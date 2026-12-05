@@ -1,0 +1,965 @@
+{
+ "heroes": [],
+ "staging": [
+  {
+   "shot": 1,
+   "actor": "schoolgirl",
+   "dx": 0,
+   "dz": 0.75,
+   "dy": 0,
+   "before": 17.78,
+   "after": 0
+  },
+  {
+   "shot": 1,
+   "actor": "schoolboy",
+   "dx": 0,
+   "dz": 1.13,
+   "dy": 0,
+   "before": 16.12,
+   "after": 0
+  },
+  {
+   "shot": 1,
+   "actor": "kid",
+   "dx": 2.77,
+   "dz": 1.15,
+   "dy": 0,
+   "before": 28.53,
+   "after": 0
+  },
+  {
+   "shot": 4,
+   "actor": "kid",
+   "dx": 0,
+   "dz": 1.13,
+   "dy": 0,
+   "before": 24.59,
+   "after": 0
+  },
+  {
+   "shot": 4,
+   "actor": "schoolgirl",
+   "dx": 0,
+   "dz": 1.5,
+   "dy": 0,
+   "before": 23.27,
+   "after": 0
+  },
+  {
+   "shot": 6,
+   "actor": "schoolboy",
+   "dx": 2.92,
+   "dz": 2.92,
+   "dy": 0,
+   "before": 13.99,
+   "after": 0
+  },
+  {
+   "shot": 9,
+   "actor": "schoolgirl",
+   "dx": 0,
+   "dz": 0.75,
+   "dy": 0,
+   "before": 6.98,
+   "after": 0
+  },
+  {
+   "shot": 9,
+   "actor": "schoolboy",
+   "dx": 0,
+   "dz": 1.13,
+   "dy": 0,
+   "before": 6.84,
+   "after": 0
+  },
+  {
+   "shot": 10,
+   "actor": "schoolgirl",
+   "dx": 0,
+   "dz": 1.5,
+   "dy": 0,
+   "before": 20.47,
+   "after": 0
+  },
+  {
+   "shot": 10,
+   "actor": "schoolboy",
+   "dx": 0,
+   "dz": 0.75,
+   "dy": 0,
+   "before": 12.82,
+   "after": 0
+  },
+  {
+   "shot": 14,
+   "actor": "schoolgirl",
+   "dx": 0,
+   "dz": 1.13,
+   "dy": 0,
+   "before": 11.34,
+   "after": 0
+  },
+  {
+   "shot": 14,
+   "actor": "schoolboy",
+   "dx": 0,
+   "dz": 1.5,
+   "dy": 0,
+   "before": 14.08,
+   "after": 0
+  },
+  {
+   "shot": 20,
+   "actor": "kid",
+   "dx": 2.92,
+   "dz": 2.92,
+   "dy": 0,
+   "before": 13.37,
+   "after": 0
+  },
+  {
+   "shot": 45,
+   "actor": "schoolgirl",
+   "dx": 0,
+   "dz": 1.13,
+   "dy": 0,
+   "before": 11.52,
+   "after": 0
+  },
+  {
+   "shot": 45,
+   "actor": "schoolboy",
+   "dx": 0,
+   "dz": 1.88,
+   "dy": 0,
+   "before": 11.82,
+   "after": 0
+  },
+  {
+   "shot": 45,
+   "actor": "kid",
+   "dx": -2.65,
+   "dz": 2.65,
+   "dy": 0,
+   "before": 32.46,
+   "after": 0
+  },
+  {
+   "shot": 54,
+   "actor": "schoolgirl",
+   "dx": 0,
+   "dz": 0.75,
+   "dy": 0,
+   "before": 13.36,
+   "after": 0
+  },
+  {
+   "shot": 54,
+   "actor": "schoolboy",
+   "dx": 0,
+   "dz": 1.5,
+   "dy": 0,
+   "before": 10.93,
+   "after": 0
+  },
+  {
+   "shot": 54,
+   "actor": "kid",
+   "dx": 3.46,
+   "dz": 1.44,
+   "dy": 0,
+   "before": 35.64,
+   "after": 0
+  }
+ ],
+ "cameras": [
+  {
+   "shot": 1,
+   "az": -45,
+   "dist": 1,
+   "rig": "wide",
+   "up": 0,
+   "orbit": 23.8,
+   "sweep": 0.35,
+   "hero": "max",
+   "before": 13,
+   "after": 8.399999999999999
+  },
+  {
+   "shot": 2,
+   "az": 0,
+   "dist": 1.5,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -23.8,
+   "sweep": -0.35,
+   "before": 6,
+   "after": 2
+  },
+  {
+   "shot": 4,
+   "az": -45,
+   "dist": 1,
+   "rig": "wide",
+   "up": 0,
+   "orbit": -10.8,
+   "sweep": -0.45,
+   "hero": "teacher",
+   "before": 22,
+   "after": 11
+  },
+  {
+   "shot": 6,
+   "az": -20,
+   "dist": 1,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -8.4,
+   "sweep": -0.35,
+   "before": 9,
+   "after": 8
+  },
+  {
+   "shot": 8,
+   "az": 0,
+   "dist": 1,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -4.8,
+   "sweep": -0.2,
+   "before": 16,
+   "after": 0
+  },
+  {
+   "shot": 9,
+   "az": -20,
+   "dist": 1,
+   "rig": "wide",
+   "up": 0,
+   "orbit": 4.8,
+   "sweep": 0.2,
+   "hero": "max",
+   "before": 15,
+   "after": 7
+  },
+  {
+   "shot": 10,
+   "az": -45,
+   "dist": 1,
+   "rig": "wide",
+   "up": 0,
+   "orbit": -4.8,
+   "sweep": -0.2,
+   "hero": "max",
+   "before": 13,
+   "after": 7
+  },
+  {
+   "shot": 11,
+   "az": 20,
+   "dist": 1,
+   "rig": "medium",
+   "up": 0,
+   "orbit": 9.6,
+   "sweep": 0.4,
+   "before": 3,
+   "after": 0
+  },
+  {
+   "shot": 12,
+   "az": -20,
+   "dist": 1,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -9.6,
+   "sweep": -0.4,
+   "before": 1,
+   "after": 0
+  },
+  {
+   "shot": 14,
+   "az": -20,
+   "dist": 1,
+   "rig": "wide",
+   "up": 0,
+   "orbit": -8.4,
+   "sweep": -0.35,
+   "hero": "teacher",
+   "before": 7,
+   "after": 2
+  },
+  {
+   "shot": 19,
+   "az": -45,
+   "dist": 1,
+   "rig": "close",
+   "up": 0,
+   "orbit": 10.8,
+   "sweep": 0.45,
+   "before": 1,
+   "after": 0
+  },
+  {
+   "shot": 20,
+   "az": -20,
+   "dist": 1,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -8.4,
+   "sweep": -0.35,
+   "before": 6,
+   "after": 5
+  },
+  {
+   "shot": 21,
+   "az": 0,
+   "dist": 1.5,
+   "rig": "medium",
+   "up": 0,
+   "orbit": 4.8,
+   "sweep": 0.2,
+   "before": 5,
+   "after": 3
+  },
+  {
+   "shot": 26,
+   "az": -20,
+   "dist": 1,
+   "rig": "close",
+   "up": 0,
+   "orbit": -8.4,
+   "sweep": -0.35,
+   "before": 1,
+   "after": 0
+  },
+  {
+   "shot": 30,
+   "az": -20,
+   "dist": 1,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -9.6,
+   "sweep": -0.4,
+   "before": 1,
+   "after": 0
+  },
+  {
+   "shot": 42,
+   "az": 0,
+   "dist": 1.25,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -9.6,
+   "sweep": -0.4,
+   "before": 3,
+   "after": 0
+  },
+  {
+   "shot": 45,
+   "az": -20,
+   "dist": 1,
+   "rig": "wide",
+   "up": 0,
+   "orbit": 9.6,
+   "sweep": 0.4,
+   "hero": "maxB",
+   "before": 7,
+   "after": 4
+  },
+  {
+   "shot": 54,
+   "az": -45,
+   "dist": 1,
+   "rig": "wide",
+   "up": 0.6,
+   "orbit": -8.4,
+   "sweep": -0.35,
+   "hero": "maxB",
+   "before": 13,
+   "after": 10
+  },
+  {
+   "shot": 55,
+   "az": 0,
+   "dist": 1.25,
+   "rig": "medium",
+   "up": 0,
+   "orbit": 8.4,
+   "sweep": 0.35,
+   "before": 6,
+   "after": 0
+  },
+  {
+   "shot": 60,
+   "az": 0,
+   "dist": 1.25,
+   "rig": "medium",
+   "up": 0,
+   "orbit": -9.6,
+   "sweep": -0.4,
+   "before": 2,
+   "after": 0
+  }
+ ],
+ "anchors": [],
+ "unsolved": [
+  {
+   "shot": 1,
+   "findings": 8,
+   "timedOut": false,
+   "ms": 458,
+   "units": 138
+  },
+  {
+   "shot": 2,
+   "findings": 2,
+   "timedOut": false,
+   "ms": 137,
+   "units": 133
+  },
+  {
+   "shot": 4,
+   "findings": 11,
+   "timedOut": false,
+   "ms": 842,
+   "units": 138
+  },
+  {
+   "shot": 6,
+   "findings": 9,
+   "timedOut": false,
+   "ms": 186,
+   "units": 138
+  },
+  {
+   "shot": 9,
+   "findings": 7,
+   "timedOut": false,
+   "ms": 249,
+   "units": 138
+  },
+  {
+   "shot": 10,
+   "findings": 7,
+   "timedOut": true,
+   "ms": 249,
+   "units": 150
+  },
+  {
+   "shot": 14,
+   "findings": 2,
+   "timedOut": true,
+   "ms": 149,
+   "units": 150
+  },
+  {
+   "shot": 20,
+   "findings": 6,
+   "timedOut": false,
+   "ms": 74,
+   "units": 138
+  },
+  {
+   "shot": 21,
+   "findings": 3,
+   "timedOut": false,
+   "ms": 54,
+   "units": 138
+  },
+  {
+   "shot": 45,
+   "findings": 4,
+   "timedOut": true,
+   "ms": 170,
+   "units": 150
+  },
+  {
+   "shot": 54,
+   "findings": 10,
+   "timedOut": false,
+   "ms": 179,
+   "units": 138
+  }
+ ],
+ "composition_kept": [],
+ "choice": [
+  {
+   "shot": 1,
+   "raw": {
+    "5.3": 2,
+    "5.5": 3,
+    "4.6": 4,
+    "2.1": 1
+   },
+   "solved": {
+    "5.3": 1,
+    "5.5": 2,
+    "4.6": 2,
+    "2.1": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 2,
+   "raw": {
+    "5.3": 1,
+    "5.5": 1
+   },
+   "solved": {
+    "5.3": 1,
+    "5.5": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 3,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 4,
+   "raw": {
+    "5.3": 1,
+    "5.1": 2,
+    "5.5": 2,
+    "4.6": 3
+   },
+   "solved": {
+    "5.3": 1,
+    "5.5": 1,
+    "5.1": 1,
+    "4.6": 1,
+    "2.1": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 5,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 6,
+   "raw": {
+    "5.3": 2,
+    "5.1": 1,
+    "4.6": 2,
+    "5.4": 2
+   },
+   "solved": {
+    "5.3": 2,
+    "5.4": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 7,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 8,
+   "raw": {
+    "5.4": 1,
+    "5.6": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 9,
+   "raw": {
+    "5.3": 3,
+    "5.1": 3,
+    "4.6": 2
+   },
+   "solved": {
+    "5.3": 1,
+    "5.1": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 10,
+   "raw": {
+    "5.3": 1,
+    "5.1": 3,
+    "4.6": 2
+   },
+   "solved": {
+    "5.3": 1,
+    "5.1": 1,
+    "2.1": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 11,
+   "raw": {
+    "5.5": 1,
+    "5.1": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 12,
+   "raw": {
+    "2.1": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 13,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 14,
+   "raw": {
+    "5.1": 2,
+    "4.6": 2
+   },
+   "solved": {
+    "5.1": 2
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 15,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 16,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 17,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 18,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 19,
+   "raw": {
+    "2.1": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 20,
+   "raw": {
+    "5.3": 1,
+    "5.1": 1,
+    "4.6": 1,
+    "5.4": 1
+   },
+   "solved": {
+    "5.3": 1,
+    "5.4": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 21,
+   "raw": {
+    "5.3": 1,
+    "5.5": 2
+   },
+   "solved": {
+    "5.3": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 22,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 23,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 24,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 25,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 26,
+   "raw": {
+    "2.1": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 27,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 28,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 29,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 30,
+   "raw": {
+    "2.1": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 31,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 32,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 33,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 34,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 35,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 36,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 37,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 38,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 39,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 40,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 41,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 42,
+   "raw": {
+    "5.5": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 43,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 44,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 45,
+   "raw": {
+    "5.3": 1,
+    "5.1": 3,
+    "4.6": 3
+   },
+   "solved": {
+    "5.3": 1,
+    "5.1": 3
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 46,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 47,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 48,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 49,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 50,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 51,
+   "raw": {
+    "5.5": 1
+   },
+   "solved": {
+    "5.5": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 52,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 53,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 54,
+   "raw": {
+    "5.3": 1,
+    "5.1": 3,
+    "4.6": 2,
+    "2.1": 1
+   },
+   "solved": {
+    "5.3": 1,
+    "5.1": 1,
+    "2.1": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 55,
+   "raw": {
+    "5.5": 1,
+    "2.1": 1
+   },
+   "solved": {
+    "2.1": 1
+   },
+   "took": "solved"
+  },
+  {
+   "shot": 56,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 57,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 58,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 59,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 60,
+   "raw": {
+    "5.5": 1
+   },
+   "solved": {},
+   "took": "solved"
+  },
+  {
+   "shot": 61,
+   "raw": {},
+   "solved": {},
+   "took": "solved"
+  }
+ ]
+}

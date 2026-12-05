@@ -8,24 +8,42 @@
   body { margin: 0; font: 16px/1.5 -apple-system, system-ui, sans-serif; background: #111318; color: #e9e9ee; }
   main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
   h1 { font-size: 24px; margin: 0 0 4px; }
-  .status { display: inline-block; background: #3a2f00; color: #ffd84a; border-radius: 6px; padding: 2px 10px; font-size: 14px; }
+  h2 { font-size: 19px; margin-top: 28px; }
+  .status { display: inline-block; background: #12361f; color: #7be495; border-radius: 6px; padding: 2px 10px; font-size: 14px; }
   a { color: #7cc4ff; }
+  video { display: block; width: 100%; max-width: 405px; margin: 16px auto; border-radius: 10px; background: #000; }
   img { width: 100%; border-radius: 8px; margin-top: 8px; }
+  .btn { display: inline-block; background: #2b6cb0; color: #fff; text-decoration: none; border-radius: 8px; padding: 8px 14px; margin: 4px 8px 4px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  td { border-bottom: 1px solid #2a2d36; padding: 6px 4px; vertical-align: top; }
   ul { padding-left: 20px; }
 </style>
 </head>
 <body>
 <main>
   <h1>Level One: Roblox-шорт на движке sancho</h1>
-  <p><span class="status">В работе: ролик появится здесь, когда будет готов</span></p>
-  <p>Один вертикальный ролик 1080×1920 по сценарию «In this world, everyone has a level». Ассеты, музыка и звуки сделаны с нуля, озвучка будет локальной моделью. Каждая стадия засекается секундомером.</p>
+  <p><span class="status">Готово</span></p>
+  <video controls playsinline preload="metadata" poster="poster.jpg" src="level-one.mp4"></video>
+  <p>
+    <a class="btn" href="level-one.mp4" download>Скачать ролик (MP4, 40 МБ)</a>
+    <a class="btn" href="https://github.com/timaskar/sancho-roblox-shorts/archive/refs/heads/main.zip">Скачать всё одним архивом</a>
+  </p>
+  <table>
+    <tr><td>Ролик</td><td>97 с, 1080×1920, 30 к/с, 61 план, субтитры по одному слову, сведение −15.1 LUFS</td></tr>
+    <tr><td>Голос</td><td>локальная модель Ming-3.0-tts-0.5B (MIT), голос US_James: 72 из 72 окончаний предложений целы, тон на концах проверен и перечитан, 0 неверно прочитанных слов</td></tr>
+    <tr><td>Скорость</td><td>машинное время из готового сценария около 4.5 мин, рендер 2916 кадров за 43 с; весь путь с нуля и разовой подготовкой 2 ч 13 мин</td></tr>
+    <tr><td>Ассеты</td><td>персонажи, локации, музыка и звуки сделаны с нуля скриптами, без чужих текстур и сэмплов</td></tr>
+  </table>
+  <h2>Анализ и подход</h2>
   <ul>
-    <li><a href="https://github.com/timaskar/sancho-roblox-shorts">Репозиторий: всё, что сделано, и как собрать</a></li>
+    <li><a href="https://github.com/timaskar/sancho-roblox-shorts/blob/main/analysis/voice-analysis.md">Озвучка: какие локальные модели сравнивались, окончания и тон, почему Ming-3.0</a> (<a href="https://github.com/timaskar/sancho-roblox-shorts/tree/main/analysis/voice-samples">семплы для прослушивания</a>)</li>
+    <li><a href="https://github.com/timaskar/sancho-roblox-shorts/blob/main/analysis/speed-of-creation.md">Скорость создания ролика</a></li>
     <li><a href="https://github.com/timaskar/sancho-roblox-shorts/blob/main/analysis/device-comparison.md">Насколько этот Mac быстрее старых машин</a></li>
+    <li><a href="https://github.com/timaskar/sancho-roblox-shorts#readme">Как я работал и как собрать ролик заново</a></li>
     <li><a href="https://github.com/timaskar/sancho-roblox-shorts/blob/main/episodes/level-one/script.json">Сценарий ролика</a></li>
   </ul>
-  <h2>Черновые кадры всех 61 плана</h2>
-  <img src="progress/shots-draft.jpg" alt="Черновые кадры всех планов ролика">
+  <h2>Все 61 план ролика</h2>
+  <img src="shots.jpg" alt="Кадры всех 61 плана ролика">
 </main>
 </body>
 </html>

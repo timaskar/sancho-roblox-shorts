@@ -1,0 +1,3211 @@
+{
+ "_doc": "autoplan from level-one (Everyone has a level above their head): one shot per phrase; rules.json fills camera moves, punch-ins and flashes",
+ "title": "Everyone has a level above their head",
+ "voice_map": "../voice/paced/voice-map-paced.json",
+ "voice": "../voice/paced/voice-paced.wav",
+ "start": 0,
+ "end": 97.196,
+ "fps": 30,
+ "lead": 0.06,
+ "light": null,
+ "accent": "everyone|floats|hide|higher|dad|sister|me|lowest|ones|nobody|brock|takes|food|laughs|alone|decided|trained|reading|lifted|helped|still|patted|cried|knocked|gave|broken|small|idea|opened|dusty|screen|typed|shaking|numbers|wasn't|sign|first|billion|nodded|glitched|ten|dropped|jaw|froze|walked|reached|saw|face|he|fence|brought|sir|never|remember|smiled|secret|flickered|didn't|infinity",
+ "hide_models": [],
+ "warehouse": true,
+ "wh_light": "warm-gneef",
+ "actors": {
+  "max": {
+   "role": "max",
+   "outfit": 1,
+   "tag": "LVL 1",
+   "tag_scale": 0.8
+  },
+  "schoolgirl": {
+   "role": "schoolgirl",
+   "outfit": 1
+  },
+  "schoolboy": {
+   "role": "schoolboy",
+   "outfit": 1
+  },
+  "kid": {
+   "role": "kid",
+   "outfit": 1
+  },
+  "teacher": {
+   "role": "teacher",
+   "outfit": 1
+  },
+  "dad": {
+   "role": "dad",
+   "outfit": 1,
+   "tag": "LVL 40",
+   "tag_scale": 0.8
+  },
+  "sister": {
+   "role": "sister",
+   "outfit": 1,
+   "tag": "LVL 99",
+   "tag_scale": 0.8
+  },
+  "brock": {
+   "role": "brock",
+   "outfit": 1,
+   "tag": "LVL 60",
+   "tag_scale": 0.8
+  },
+  "grandpa": {
+   "role": "grandpa",
+   "outfit": 1,
+   "tag": "LVL 8",
+   "tag_scale": 0.8
+  },
+  "maxB": {
+   "role": "max",
+   "outfit": 1,
+   "tag": "LVL 1,000,000,000",
+   "tag_scale": 0.62
+  }
+ },
+ "shots": [
+  {
+   "w": 0,
+   "check": "In",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 3,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 3,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "point_up",
+       "face": "joy"
+      }
+     ]
+    },
+    "schoolgirl": {
+     "place": [
+      2.2,
+      1.2,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 3,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "wave_hi",
+       "face": "joy"
+      }
+     ],
+     "tag": "LVL 12"
+    },
+    "schoolboy": {
+     "place": [
+      -2.2,
+      1.2,
+      20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 3,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "cheer_arms_up",
+       "face": "joy"
+      }
+     ],
+     "tag": "LVL 9"
+    },
+    "kid": {
+     "place": [
+      3.8,
+      2.6,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 3,
+       "dur": 0.4,
+       "ease": "out",
+       "pose": "jump_joy",
+       "face": "joy",
+       "move": [
+        0,
+        -1.5
+       ]
+      }
+     ],
+     "tag": "LVL 2"
+    }
+   },
+   "cam": {
+    "rig": "wide",
+    "on": "max",
+    "group": true
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max",
+    "schoolgirl",
+    "schoolboy",
+    "kid"
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "max",
+     "w": 3
+    }
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 7,
+   "check": "It",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 8,
+   "actors": {
+    "schoolgirl": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 8,
+       "dur": 0.4,
+       "ease": "out",
+       "pose": "point_up",
+       "face": "joy",
+       "move": [
+        0,
+        1.5
+       ]
+      }
+     ],
+     "tag": "LVL 12"
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "schoolgirl",
+    "move": "tilt_up",
+    "pan": 0.15
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "schoolgirl"
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "schoolgirl",
+     "w": 8
+    }
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 13,
+   "check": "You",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 15,
+   "actors": {
+    "schoolboy": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_worried",
+     "face": "calm",
+     "act": [
+      {
+       "w": 15,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "scared_hands_up",
+       "face": "confusion"
+      }
+     ],
+     "tag": "LVL 9"
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "schoolboy"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "schoolboy"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 18,
+   "check": "The",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 19,
+   "actors": {
+    "teacher": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 19,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "proud_hands_hips",
+       "face": "pride"
+      }
+     ],
+     "tag": "LVL 35"
+    },
+    "kid": {
+     "place": [
+      2.2,
+      1.2,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 19,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "salute",
+       "face": "joy"
+      }
+     ],
+     "tag": "LVL 2"
+    },
+    "schoolgirl": {
+     "place": [
+      -2.2,
+      1.2,
+      20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 19,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "cheer_arms_up",
+       "face": "joy"
+      }
+     ],
+     "tag": "LVL 12"
+    }
+   },
+   "cam": {
+    "rig": "wide",
+    "on": "teacher",
+    "group": true
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "teacher",
+    "kid",
+    "schoolgirl"
+   ],
+   "emo": "power"
+  },
+  {
+   "w": 25,
+   "check": "My",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 26,
+   "actors": {
+    "dad": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 26,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "proud_chest_out",
+       "face": "pride"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "dad"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "dad"
+   ],
+   "emo": "power"
+  },
+  {
+   "w": 30,
+   "check": "My",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 31,
+   "actors": {
+    "sister": {
+     "place": [
+      1.4,
+      0,
+      30,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 31,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "wave_hi",
+       "face": "joy"
+      }
+     ]
+    },
+    "schoolboy": {
+     "place": [
+      -1.4,
+      0.4,
+      -30,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 31,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "cheer_arms_up",
+       "face": "joy"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "sister",
+    "with": "schoolboy"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "sister",
+    "schoolboy"
+   ],
+   "fx": [
+    {
+     "type": "sparkles",
+     "on": "sister",
+     "w": 31
+    }
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 35,
+   "check": "And",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 36,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 36,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "shrug",
+       "face": "confusion"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 39,
+   "check": "The",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 40,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 40,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "sad_slump",
+       "face": "cry"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "high",
+    "on": "max",
+    "move": "pull"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 46,
+   "check": "Level",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 47,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 47,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "wave_hi",
+       "face": "confusion"
+      }
+     ]
+    },
+    "schoolgirl": {
+     "place": [
+      2.2,
+      1.2,
+      -20,
+      0
+     ],
+     "pose": "look_at_phone",
+     "face": "calm",
+     "act": [
+      {
+       "w": 47,
+       "dur": 0.5,
+       "ease": "out",
+       "pose": "look_at_phone",
+       "face": "calm",
+       "move": [
+        0,
+        2.5
+       ]
+      }
+     ]
+    },
+    "schoolboy": {
+     "place": [
+      -2.2,
+      1.2,
+      20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 47,
+       "dur": 0.5,
+       "ease": "out",
+       "pose": "walk_step",
+       "face": "calm",
+       "move": [
+        0,
+        2.5
+       ]
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "wide",
+    "on": "max",
+    "group": true
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max",
+    "schoolgirl",
+    "schoolboy"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 51,
+   "check": "At",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 53,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_worried",
+     "face": "calm",
+     "act": [
+      {
+       "w": 53,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "sad_slump",
+       "face": "cry"
+      }
+     ]
+    },
+    "schoolgirl": {
+     "place": [
+      2.2,
+      1.2,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 53,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "turn_back",
+       "face": "smirk"
+      }
+     ]
+    },
+    "schoolboy": {
+     "place": [
+      -2.2,
+      1.2,
+      20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 53,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "arms_crossed_annoyed",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "wide",
+    "on": "max",
+    "group": true
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max",
+    "schoolgirl",
+    "schoolboy"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 58,
+   "check": "Except",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 59,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 59,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "arms_crossed_smug",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "brock",
+    "move": "zoom"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "villain"
+  },
+  {
+   "w": 62,
+   "check": "Every",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 65,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 65,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hold_up_trophy",
+       "face": "smirk"
+      }
+     ],
+     "props": [
+      {
+       "kind": "lunch",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "villain"
+  },
+  {
+   "w": 68,
+   "check": "\"Level",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 72,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 72,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "point_laugh",
+       "face": "joy"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "villain"
+  },
+  {
+   "w": 75,
+   "check": "Everyone",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 76,
+   "actors": {
+    "teacher": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 76,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "laugh_bend",
+       "face": "joy"
+      }
+     ]
+    },
+    "schoolgirl": {
+     "place": [
+      2.2,
+      1.2,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 76,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "point_laugh",
+       "face": "joy"
+      }
+     ]
+    },
+    "schoolboy": {
+     "place": [
+      -2.2,
+      1.2,
+      20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 76,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "laugh_bend",
+       "face": "joy"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "wide",
+    "on": "teacher",
+    "group": true
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "teacher",
+    "schoolgirl",
+    "schoolboy"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 80,
+   "check": "I",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 83,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "sit",
+     "face": "calm",
+     "act": [
+      {
+       "w": 83,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "sit_cry",
+       "face": "cry"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 87,
+   "check": "So",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 89,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 89,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "fist_pump",
+       "face": "pride"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "low",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "power"
+  },
+  {
+   "w": 93,
+   "check": "I",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 94,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 94,
+       "dur": 1.1050000000000004,
+       "ease": "linear",
+       "pose": "run_happy",
+       "face": "w_hold_it_in",
+       "cycle": "run",
+       "move": [
+        0,
+        5
+       ]
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 98,
+   "check": "Push-ups",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 100,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 100,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hold_item_forward",
+       "face": "confusion"
+      }
+     ],
+     "props": [
+      {
+       "kind": "book",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 102,
+   "check": "I",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 103,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 103,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "throw_up_r",
+       "face": "w_hold_it_in"
+      }
+     ],
+     "props": [
+      {
+       "kind": "rock",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "power"
+  },
+  {
+   "w": 109,
+   "check": "I",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 111,
+   "actors": {
+    "max": {
+     "place": [
+      1.4,
+      0,
+      30,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 111,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "open_palms_explain",
+       "face": "joy"
+      }
+     ]
+    },
+    "kid": {
+     "place": [
+      -1.4,
+      0.4,
+      -30,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 111,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hold_item_forward",
+       "face": "confusion"
+      }
+     ],
+     "props": [
+      {
+       "kind": "book",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max",
+    "with": "kid"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max",
+    "kid"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 116,
+   "check": "My",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 118,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 118,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "facepalm",
+       "face": "cry"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max",
+    "move": "tilt_up"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 120,
+   "check": "Dad",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 121,
+   "actors": {
+    "dad": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 121,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "lean_in",
+       "face": "confusion"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "dad"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "dad"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 126,
+   "check": "\"Some",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 130,
+   "actors": {
+    "dad": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 130,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "shrug",
+       "face": "calm"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "dad"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "dad"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 132,
+   "check": "That",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 135,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 135,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "cry_hands_face",
+       "face": "cry"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "sad"
+  },
+  {
+   "w": 139,
+   "check": "Then",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 141,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 141,
+       "dur": 0.5,
+       "ease": "out",
+       "pose": "wave_hi",
+       "face": "joy",
+       "move": [
+        0,
+        2.5
+       ]
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 145,
+   "check": "He",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 146,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 146,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hold_out_r",
+       "face": "smirk"
+      }
+     ],
+     "props": [
+      {
+       "kind": "key",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "fx": [
+    {
+     "type": "sparkles",
+     "on": "grandpa",
+     "w": 146
+    }
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 152,
+   "check": "\"Your",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 155,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 155,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "lean_in",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "smug"
+  },
+  {
+   "w": 158,
+   "check": "\"It's",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 161,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 161,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "point_up",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "smug"
+  },
+  {
+   "w": 162,
+   "check": "I",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 165,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 165,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "thinking_chin",
+       "face": "confusion"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 169,
+   "check": "The",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 171,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 171,
+       "dur": 0.5,
+       "ease": "out",
+       "pose": "hold_item_forward",
+       "face": "confusion",
+       "move": [
+        0,
+        2.5
+       ]
+      }
+     ],
+     "props": [
+      {
+       "kind": "key",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max",
+    "move": "pull"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 175,
+   "check": "Behind",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 179,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 179,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "head_tilt_curious",
+       "face": "confusion"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "max",
+     "w": 179
+    }
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 181,
+   "check": "The",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 182,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 182,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "look_over_shoulder",
+       "face": "confusion"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "max",
+    "move": "drift_r"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 186,
+   "check": "I",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 187,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 187,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "push_hands",
+       "face": "calm"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 191,
+   "check": "The",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 195,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 195,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "jolt_startle",
+       "face": "horror"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "fear"
+  },
+  {
+   "w": 196,
+   "check": "Numbers",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 196,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 196,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hands_to_face_shock",
+       "face": "horror"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "on": "max",
+     "w": 196
+    }
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 201,
+   "check": "My",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 204,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 204,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "shocked_freeze",
+       "face": "horror"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "face",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 206,
+   "check": "My",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 207,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 207,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "look_up",
+       "face": "confusion"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 213,
+   "check": "So",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 218,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 218,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "open_palms_explain",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "smug"
+  },
+  {
+   "w": 219,
+   "check": "My",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 223,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 223,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "power_spread",
+       "face": "horror"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "max",
+    "move": "zoom"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "fx": [
+    {
+     "type": "sparkles",
+     "on": "max",
+     "w": 223
+    }
+   ],
+   "emo": "power"
+  },
+  {
+   "w": 224,
+   "check": "Grandpa",
+   "at": [
+    3000,
+    0,
+    0,
+    0
+   ],
+   "key": 225,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 225,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "arms_crossed_smug",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "smug"
+  },
+  {
+   "w": 229,
+   "check": "The",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 234,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 234,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "look_up",
+       "face": "confusion"
+      },
+      {
+       "w": 234,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL ?!"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "max"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 235,
+   "check": "Ten",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 235,
+   "actors": {
+    "max": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 235,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "shocked_freeze",
+       "face": "horror"
+      },
+      {
+       "w": 235,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL 10"
+      },
+      {
+       "w": 237,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL 1,000"
+      },
+      {
+       "w": 239,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL 1,000,000"
+      }
+     ],
+     "tag": "LVL ?!"
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "max",
+    "move": "zoom"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "max"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 240,
+   "check": "My",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 242,
+   "actors": {
+    "sister": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "look_at_phone",
+     "face": "calm",
+     "act": [
+      {
+       "w": 242,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hands_to_face_shock",
+       "face": "horror"
+      }
+     ],
+     "props": [
+      {
+       "kind": "phone",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "sister"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "sister"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 245,
+   "check": "Dad's",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 246,
+   "actors": {
+    "dad": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 246,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hand_to_mouth_gasp",
+       "face": "horror"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "dad",
+    "move": "sink"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "dad"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 250,
+   "check": "People",
+   "at": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "key": 251,
+   "actors": {
+    "maxB": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 251,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "shrug",
+       "face": "confusion"
+      }
+     ]
+    },
+    "schoolgirl": {
+     "place": [
+      2.2,
+      1.2,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 251,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "shocked_freeze",
+       "face": "horror"
+      }
+     ]
+    },
+    "schoolboy": {
+     "place": [
+      -2.2,
+      1.2,
+      20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 251,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hand_to_mouth_gasp",
+       "face": "horror"
+      }
+     ]
+    },
+    "kid": {
+     "place": [
+      3.8,
+      2.6,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 251,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "scared_hands_up",
+       "face": "fear"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "wide",
+    "on": "maxB",
+    "group": true
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "maxB",
+    "schoolgirl",
+    "schoolboy",
+    "kid"
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "on": "maxB",
+     "w": 251
+    }
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 255,
+   "check": "At",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 258,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 258,
+       "dur": 0.5,
+       "ease": "out",
+       "pose": "arms_crossed_smug",
+       "face": "smirk",
+       "move": [
+        0,
+        2.5
+       ]
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "villain"
+  },
+  {
+   "w": 261,
+   "check": "He",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 262,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 262,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hold_out_r",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "villain"
+  },
+  {
+   "w": 266,
+   "check": "Then",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 268,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 268,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "look_up",
+       "face": "fear"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "fear"
+  },
+  {
+   "w": 271,
+   "check": "His",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 272,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 272,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "shocked_freeze",
+       "face": "horror"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "face",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "fear"
+  },
+  {
+   "w": 275,
+   "check": "And",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 276,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 276,
+       "dur": 0.6,
+       "ease": "linear",
+       "pose": "run_scared",
+       "face": "horror",
+       "cycle": "run",
+       "move": [
+        0,
+        5
+       ]
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "fear"
+  },
+  {
+   "w": 278,
+   "check": "He",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 283,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 283,
+       "dur": 0.6,
+       "ease": "linear",
+       "pose": "run_scared",
+       "face": "horror",
+       "cycle": "run",
+       "move": [
+        0,
+        5
+       ]
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "fx": [
+    {
+     "type": "poof",
+     "on": "brock",
+     "w": 283,
+     "h": 1.2
+    }
+   ],
+   "emo": "fear"
+  },
+  {
+   "w": 284,
+   "check": "The",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 288,
+   "actors": {
+    "brock": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_worried",
+     "face": "calm",
+     "act": [
+      {
+       "w": 288,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "kneel_beg",
+       "face": "fear"
+      }
+     ],
+     "props": [
+      {
+       "kind": "lunch",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "brock"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "brock"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 291,
+   "check": "Even",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 296,
+   "actors": {
+    "teacher": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 296,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "salute",
+       "face": "joy"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "teacher"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "teacher"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 297,
+   "check": "Now",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 298,
+   "actors": {
+    "maxB": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 298,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "stand_smile",
+       "face": "joy"
+      }
+     ]
+    },
+    "schoolgirl": {
+     "place": [
+      2.2,
+      1.2,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 298,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "wave_hi",
+       "face": "joy"
+      }
+     ]
+    },
+    "schoolboy": {
+     "place": [
+      -2.2,
+      1.2,
+      20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 298,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "jump_joy",
+       "face": "joy"
+      }
+     ]
+    },
+    "kid": {
+     "place": [
+      3.8,
+      2.6,
+      -20,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 298,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "cheer_arms_up",
+       "face": "joy"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "wide",
+    "on": "maxB",
+    "group": true
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "maxB",
+    "schoolgirl",
+    "schoolboy",
+    "kid"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 304,
+   "check": "But",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 306,
+   "actors": {
+    "maxB": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 306,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hold_out_r",
+       "face": "smirk"
+      }
+     ],
+     "props": [
+      {
+       "kind": "lunch",
+       "hand": "Right"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "maxB"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "maxB"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 310,
+   "check": "Because",
+   "at": [
+    1000,
+    0,
+    0,
+    0
+   ],
+   "key": 312,
+   "actors": {
+    "maxB": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 312,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hand_on_chest",
+       "face": "joy"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "maxB",
+    "move": "drift_l"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "maxB"
+   ],
+   "fx": [
+    {
+     "type": "sparkles",
+     "on": "maxB",
+     "w": 312
+    }
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 316,
+   "check": "That",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 319,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 319,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "stand_smile",
+       "face": "joy"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "joy"
+  },
+  {
+   "w": 322,
+   "check": "\"Now",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 326,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 326,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "lean_in",
+       "face": "smirk"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "close",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "smug"
+  },
+  {
+   "w": 329,
+   "check": "His",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 331,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 331,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "arms_crossed",
+       "face": "calm"
+      },
+      {
+       "w": 331,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL ∞"
+      },
+      {
+       "w": 332,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL 8"
+      },
+      {
+       "w": 333,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL ∞"
+      },
+      {
+       "w": 334,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL 8"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "grandpa"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 335,
+   "check": "It",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 336,
+   "actors": {
+    "maxB": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 336,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "hands_to_face_shock",
+       "face": "horror"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "medium",
+    "on": "maxB"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "maxB"
+   ],
+   "emo": "shock"
+  },
+  {
+   "w": 340,
+   "check": "It",
+   "at": [
+    2000,
+    0,
+    0,
+    0
+   ],
+   "key": 342,
+   "actors": {
+    "grandpa": {
+     "place": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "pose": "stand_neutral",
+     "face": "calm",
+     "act": [
+      {
+       "w": 342,
+       "dur": 0.2,
+       "ease": "snap",
+       "pose": "power_spread",
+       "face": "smirk"
+      },
+      {
+       "w": 342,
+       "dur": 0.05,
+       "ease": "snap",
+       "tag": "LVL ∞"
+      }
+     ]
+    }
+   },
+   "cam": {
+    "rig": "low",
+    "on": "grandpa",
+    "move": "zoom"
+   },
+   "fx_auto": false,
+   "in_frame": [
+    "grandpa"
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "on": "grandpa",
+     "w": 342
+    }
+   ],
+   "emo": "power"
+  }
+ ]
+}

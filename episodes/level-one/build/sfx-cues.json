@@ -1,0 +1,137 @@
+[
+ {
+  "id": "own-sparkle",
+  "t": 8.42,
+  "gain_db": -2
+ },
+ {
+  "id": "own-whoosh",
+  "t": 15.44,
+  "gain_db": -4
+ },
+ {
+  "id": "own-boom",
+  "t": 17.64,
+  "gain_db": -8
+ },
+ {
+  "id": "own-whoosh",
+  "t": 25.952,
+  "gain_db": -4
+ },
+ {
+  "id": "own-whoosh",
+  "t": 33.977,
+  "gain_db": -4
+ },
+ {
+  "id": "own-knock",
+  "t": 41.097,
+  "gain_db": -2
+ },
+ {
+  "id": "own-ding",
+  "t": 43.112,
+  "gain_db": -2
+ },
+ {
+  "id": "own-whoosh",
+  "t": 47.817,
+  "gain_db": -4
+ },
+ {
+  "id": "own-pop",
+  "t": 53.002,
+  "gain_db": -10
+ },
+ {
+  "id": "own-pop",
+  "t": 53.322,
+  "gain_db": -10
+ },
+ {
+  "id": "own-pop",
+  "t": 53.402,
+  "gain_db": -10
+ },
+ {
+  "id": "own-pop",
+  "t": 53.562,
+  "gain_db": -10
+ },
+ {
+  "id": "own-riser",
+  "t": 54.377,
+  "gain_db": -6
+ },
+ {
+  "id": "own-glitch",
+  "t": 55.597,
+  "gain_db": -2
+ },
+ {
+  "id": "own-boom",
+  "t": 63.029,
+  "gain_db": -2
+ },
+ {
+  "id": "own-whoosh",
+  "t": 65.291,
+  "gain_db": -4
+ },
+ {
+  "id": "own-glitch",
+  "t": 66.551,
+  "gain_db": -2
+ },
+ {
+  "id": "own-pop",
+  "t": 67.021,
+  "gain_db": -4
+ },
+ {
+  "id": "own-pop",
+  "t": 67.606,
+  "gain_db": -4
+ },
+ {
+  "id": "own-pop",
+  "t": 68.316,
+  "gain_db": -4
+ },
+ {
+  "id": "own-whoosh",
+  "t": 72.911,
+  "gain_db": -4
+ },
+ {
+  "id": "own-whoosh",
+  "t": 78.436,
+  "gain_db": -2
+ },
+ {
+  "id": "own-boom",
+  "t": 79.961,
+  "gain_db": -6
+ },
+ {
+  "id": "own-whoosh",
+  "t": 88.431,
+  "gain_db": -4
+ },
+ {
+  "id": "own-glitch",
+  "t": 92.576,
+  "gain_db": -6
+ },
+ {
+  "id": "own-riser",
+  "t": 94.156,
+  "gain_db": -6
+ },
+ {
+  "id": "own-boom",
+  "t": 95.376,
+  "gain_db": -2
+ }
+]

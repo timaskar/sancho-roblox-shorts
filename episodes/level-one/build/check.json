@@ -1,0 +1,84 @@
+{
+ "file": "level-one.mp4",
+ "info": {
+  "frames": 2916,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "videoS": 97.2,
+  "audioS": 97.2,
+  "audioRate": 48000,
+  "audioChannels": 2,
+  "durationS": 97.2
+ },
+ "loudness": {
+  "I": -15.11,
+  "TP": -1.47,
+  "LRA": 2.3,
+  "samplePeak": -1.5
+ },
+ "asr": {
+  "model": "ggml-large-v3-turbo-q5_0.bin",
+  "words": 343,
+  "heard": 344,
+  "wer": 0.0408,
+  "diffs": [
+   [
+    "forty",
+    "40"
+   ],
+   [
+    "ninetynine",
+    "99"
+   ],
+   [
+    "one",
+    "1"
+   ],
+   [
+    "ones",
+    "1s"
+   ],
+   [
+    "sixty",
+    "60"
+   ],
+   [
+    "ones",
+    "1s"
+   ],
+   [
+    "one",
+    "1"
+   ],
+   [
+    "ones",
+    "1s"
+   ],
+   [
+    "one",
+    "1"
+   ],
+   [
+    "one",
+    "1"
+   ],
+   [
+    "one",
+    "1"
+   ],
+   [
+    "ten",
+    "10"
+   ],
+   [
+    "one",
+    "1"
+   ],
+   [
+    null,
+    "community"
+   ]
+  ]
+ }
+}

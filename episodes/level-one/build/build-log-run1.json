@@ -1,0 +1,56 @@
+{
+ "episode": "level-one",
+ "draft": false,
+ "at": "2026-12-05T20:05:56.942Z",
+ "stages": [
+  {
+   "stage": "plan",
+   "seconds": 0.01,
+   "note": "61 phrases, 343 words, 97.2 s, 61 shots",
+   "words": 343,
+   "seconds_of_video": 97.2,
+   "shots": 61,
+   "estimated": false
+  },
+  {
+   "stage": "solve",
+   "seconds": 4.24,
+   "note": "camera changes 20, staging moves 19, unsolved shots 11, composition kept over the solver in 0 ()",
+   "unsolved": 11,
+   "kept": 0
+  },
+  {
+   "stage": "gates",
+   "seconds": 1.25,
+   "note": "2860 sampled frames: errors 57, warnings 17 (5.3: 33, 5.5: 5, 4.6: 3, 2.1: 5, 5.1: 9, 5.4: 2)",
+   "errors": 57,
+   "warnings": 17
+  },
+  {
+   "stage": "stills",
+   "seconds": 4.05,
+   "note": "61 stills, missing assets: none"
+  },
+  {
+   "stage": "picture",
+   "seconds": 43.43,
+   "note": "2916 frames, 4 pages, drawn shots 61, from cache 0, 14.9 ms per drawn frame, codec h264_videotoolbox",
+   "frames": 2916,
+   "workers": 4,
+   "drawn": 61,
+   "cached": 0,
+   "msPerFrame": 14.874954832304528,
+   "codec": "h264_videotoolbox"
+  },
+  {
+   "stage": "finish",
+   "seconds": 34.28,
+   "note": "2916 frames, 97.20 s, -15.1 LUFS, peak -1.5 dBTP, music -4.5 LU under the voice, 27 sounds, 39.7 MB (captions 7.0 s, mix 4.3 s, encode 16.7 s)",
+   "lufs": -15.11,
+   "truePeak": -1.5,
+   "bytes": 39667194,
+   "sounds": 27,
+   "flashes": 7
+  }
+ ]
+}

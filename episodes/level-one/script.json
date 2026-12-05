@@ -142,7 +142,7 @@
     }
    ],
    "cam": {
-    "rig": "low"
+    "rig": "medium"
    }
   },
   {
@@ -271,7 +271,7 @@
     }
    ],
    "cam": {
-    "rig": "low",
+    "rig": "medium",
     "move": "zoom"
    },
    "sfx": [
@@ -291,11 +291,6 @@
      "act": "hold_up_trophy",
      "prop": "lunch",
      "face": "smirk"
-    },
-    {
-     "role": "max",
-     "act": "kneel_beg",
-     "face": "cry"
     }
    ]
   },
@@ -310,11 +305,6 @@
      "role": "brock",
      "act": "point_laugh",
      "face": "joy"
-    },
-    {
-     "role": "max",
-     "act": "cower",
-     "face": "fear"
     }
    ]
   },
@@ -471,11 +461,6 @@
      "role": "dad",
      "act": "lean_in",
      "face": "confusion"
-    },
-    {
-     "role": "max",
-     "act": "sad_slump",
-     "face": "cry"
     }
    ]
   },
@@ -490,11 +475,6 @@
      "role": "dad",
      "act": "shrug",
      "face": "calm"
-    },
-    {
-     "role": "max",
-     "act": "cry_standing",
-     "face": "cry"
     }
    ]
   },
@@ -527,11 +507,6 @@
      "act": "wave_hi",
      "move": "step",
      "face": "joy"
-    },
-    {
-     "role": "max",
-     "act": "jolt_startle",
-     "face": "confusion"
     }
    ],
    "sfx": [
@@ -550,11 +525,6 @@
      "act": "hold_out_r",
      "prop": "key",
      "face": "smirk"
-    },
-    {
-     "role": "max",
-     "act": "lean_in",
-     "face": "confusion"
     }
    ],
    "effect": [
@@ -595,11 +565,6 @@
      "role": "grandpa",
      "act": "point_up",
      "face": "smirk"
-    },
-    {
-     "role": "max",
-     "act": "look_up",
-     "face": "confusion"
     }
    ]
   },
@@ -785,8 +750,7 @@
     }
    ],
    "cam": {
-    "rig": "low",
-    "move": "tilt_up"
+    "rig": "medium"
    }
   },
   {
@@ -800,11 +764,6 @@
      "role": "grandpa",
      "act": "open_palms_explain",
      "face": "smirk"
-    },
-    {
-     "role": "max",
-     "act": "head_tilt_curious",
-     "face": "confusion"
     }
    ]
   },
@@ -822,8 +781,8 @@
     }
    ],
    "cam": {
-    "rig": "low",
-    "move": "rise"
+    "rig": "medium",
+    "move": "zoom"
    },
    "effect": [
     "sparkles"
@@ -843,11 +802,6 @@
      "role": "grandpa",
      "act": "arms_crossed_smug",
      "face": "smirk"
-    },
-    {
-     "role": "max",
-     "act": "look_left",
-     "face": "confusion"
     }
    ]
   },
@@ -865,8 +819,7 @@
     }
    ],
    "cam": {
-    "rig": "medium",
-    "move": "tilt_up"
+    "rig": "medium"
    },
    "tag_steps": [
     [
@@ -941,12 +894,6 @@
      "act": "hands_to_face_shock",
      "prop": "phone",
      "face": "horror"
-    },
-    {
-     "role": "max",
-     "act": "stand_smile",
-     "face": "joy",
-     "name": "maxB"
     }
    ]
   },
@@ -1027,13 +974,6 @@
      "role": "brock",
      "act": "hold_out_r",
      "face": "smirk"
-    },
-    {
-     "role": "max",
-     "act": "stand_smile",
-     "prop": "lunch",
-     "face": "calm",
-     "name": "maxB"
     }
    ]
   },
@@ -1048,12 +988,6 @@
      "role": "brock",
      "act": "look_up",
      "face": "fear"
-    },
-    {
-     "role": "max",
-     "act": "stand_smile",
-     "face": "smirk",
-     "name": "maxB"
     }
    ]
   },
@@ -1130,12 +1064,6 @@
      "act": "kneel_beg",
      "prop": "lunch",
      "face": "fear"
-    },
-    {
-     "role": "max",
-     "act": "head_tilt_curious",
-     "face": "smirk",
-     "name": "maxB"
     }
    ]
   },
@@ -1150,12 +1078,6 @@
      "role": "teacher",
      "act": "salute",
      "face": "joy"
-    },
-    {
-     "role": "max",
-     "act": "shrug",
-     "face": "confusion",
-     "name": "maxB"
     }
    ]
   },
@@ -1198,15 +1120,10 @@
    "actors": [
     {
      "role": "max",
+     "name": "maxB",
      "act": "hold_out_r",
      "prop": "lunch",
-     "face": "smirk",
-     "name": "maxB"
-    },
-    {
-     "role": "brock",
-     "act": "hand_on_chest",
-     "face": "joy"
+     "face": "smirk"
     }
    ]
   },
@@ -1243,12 +1160,6 @@
      "role": "grandpa",
      "act": "stand_smile",
      "face": "joy"
-    },
-    {
-     "role": "max",
-     "act": "stand_smile",
-     "face": "joy",
-     "name": "maxB"
     }
    ]
   },
@@ -1283,8 +1194,7 @@
     }
    ],
    "cam": {
-    "rig": "medium",
-    "move": "tilt_up"
+    "rig": "medium"
    },
    "tag_steps": [
     [

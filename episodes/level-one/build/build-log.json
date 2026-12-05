@@ -1,0 +1,143 @@
+{
+ "episode": "level-one",
+ "draft": false,
+ "at": "2026-12-05T20:10:15.473Z",
+ "stages": [
+  {
+   "stage": "plan",
+   "seconds": 0.01,
+   "note": "61 phrases, 343 words, 97.2 s, 61 shots",
+   "words": 343,
+   "seconds_of_video": 97.2,
+   "shots": 61,
+   "estimated": false
+  },
+  {
+   "stage": "solve",
+   "seconds": 5.04,
+   "note": "camera changes 20, staging moves 19, unsolved shots 11, composition kept over the solver in 0 ()",
+   "unsolved": 11,
+   "kept": 0
+  },
+  {
+   "stage": "gates",
+   "seconds": 1.53,
+   "note": "2860 sampled frames: errors 57, warnings 17 (5.3: 33, 5.5: 5, 4.6: 3, 2.1: 5, 5.1: 9, 5.4: 2)",
+   "errors": 57,
+   "warnings": 17
+  },
+  {
+   "stage": "stills",
+   "seconds": 5.35,
+   "note": "61 stills, missing assets: none"
+  },
+  {
+   "stage": "picture",
+   "seconds": 5.76,
+   "note": "2916 frames, 0 pages, drawn shots 0, from cache 61, codec кэш",
+   "frames": 2916,
+   "workers": 0,
+   "drawn": 0,
+   "cached": 61,
+   "msPerFrame": 0,
+   "codec": "кэш"
+  },
+  {
+   "stage": "finish",
+   "seconds": 76.91,
+   "note": "2916 frames, 97.20 s, -15.1 LUFS, peak -1.5 dBTP, music -4.5 LU under the voice, 27 sounds, 39.7 MB (captions 10.8 s, mix 7.0 s, encode 50.7 s)",
+   "lufs": -15.11,
+   "truePeak": -1.5,
+   "bytes": 39667194,
+   "sounds": 27,
+   "flashes": 7
+  },
+  {
+   "stage": "check",
+   "seconds": 16.91,
+   "note": "1080x1920, 30 fps, 97.20 s, -15.1 LUFS, -1.5 dBTP, recognised 344 of 343 words, word error 4.08%",
+   "file": "level-one.mp4",
+   "info": {
+    "frames": 2916,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoS": 97.2,
+    "audioS": 97.2,
+    "audioRate": 48000,
+    "audioChannels": 2,
+    "durationS": 97.2
+   },
+   "loudness": {
+    "I": -15.11,
+    "TP": -1.47,
+    "LRA": 2.3,
+    "samplePeak": -1.5
+   },
+   "asr": {
+    "model": "ggml-large-v3-turbo-q5_0.bin",
+    "words": 343,
+    "heard": 344,
+    "wer": 0.0408,
+    "diffs": [
+     [
+      "forty",
+      "40"
+     ],
+     [
+      "ninetynine",
+      "99"
+     ],
+     [
+      "one",
+      "1"
+     ],
+     [
+      "ones",
+      "1s"
+     ],
+     [
+      "sixty",
+      "60"
+     ],
+     [
+      "ones",
+      "1s"
+     ],
+     [
+      "one",
+      "1"
+     ],
+     [
+      "ones",
+      "1s"
+     ],
+     [
+      "one",
+      "1"
+     ],
+     [
+      "one",
+      "1"
+     ],
+     [
+      "one",
+      "1"
+     ],
+     [
+      "ten",
+      "10"
+     ],
+     [
+      "one",
+      "1"
+     ],
+     [
+      null,
+      "community"
+     ]
+    ]
+   }
+  }
+ ]
+}

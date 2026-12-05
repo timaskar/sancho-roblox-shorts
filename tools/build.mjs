@@ -96,15 +96,17 @@ if (upTo('solve') && !args.includes('--no-solve')) await timed('solve', async ()
   const r = solvePlan(ctx, world, F, { units: unitsPerShot(n), shotMs: SOLVE_BUDGET.shotMs });
   // the solver moves cameras and actors to clear its findings; where its answer looks worse than the composition it
   // started from (it pulled a two-shot back until the heads were tiny), the composition stays
-  const kept = [];
+  const kept = [], choice = [];
+  const tally = (fs) => fs.filter((f) => f.severity === 'error').reduce((a, f) => ({ ...a, [f.requirement]: (a[f.requirement] ?? 0) + 1 }), {});
   for (let i = 0; i < n; i++) {
     const solved = shots[i];
-    const bs = badness(shotFindings(solved).findings);
+    const fsS = shotFindings(solved).findings, bs = badness(fsS);
     shots[i] = raw[i];
-    const br = badness(shotFindings(raw[i]).findings);
+    const fsR = shotFindings(raw[i]).findings, br = badness(fsR);
     if (bs <= br) shots[i] = solved; else kept.push(i + 1);
+    choice.push({ shot: i + 1, raw: tally(fsR), solved: tally(fsS), took: bs <= br ? 'solved' : 'raw' });
   }
-  writeJson(path.join(OUT, 'solve.json'), { heroes: r.heroes, staging: r.staging, cameras: r.cameras, anchors: r.anchors, unsolved: r.unsolved, composition_kept: kept });
+  writeJson(path.join(OUT, 'solve.json'), { heroes: r.heroes, staging: r.staging, cameras: r.cameras, anchors: r.anchors, unsolved: r.unsolved, composition_kept: kept, choice });
   return { note: `camera changes ${r.cameras.length}, staging moves ${r.staging.length}, unsolved shots ${r.unsolved.length}, composition kept over the solver in ${kept.length} (${kept.join(', ')})`, unsolved: r.unsolved.length, kept: kept.length };
 });
 
@@ -205,12 +207,20 @@ if (upTo('check')) await timed('check', async () => {
   const report = { file: path.basename(final), info, loudness: loud };
   let note = `${info.width}x${info.height}, ${info.fps} fps, ${info.durationS.toFixed(2)} s, ${loud ? `${loud.I.toFixed(1)} LUFS, ${loud.TP.toFixed(1)} dBTP` : 'no loudness'}`;
   if (tools.has('whisper') && tools.whisperModel) {
+    fs.mkdirSync(path.join(OUT, 'asr'), { recursive: true });
     const heard = media.recognize(tools, final, { work: path.join(OUT, 'asr') });
     const clean = (w) => core.cleanWord(w).replace(/[^a-z0-9']/g, '');
     const A = words.map((w) => clean(w.word)).filter(Boolean), B = heard.words.map((w) => clean(w.word)).filter(Boolean);
     const D = Array.from({ length: A.length + 1 }, (_, i) => Array.from({ length: B.length + 1 }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)));
     for (let i = 1; i <= A.length; i++) for (let j = 1; j <= B.length; j++) D[i][j] = Math.min(D[i - 1][j] + 1, D[i][j - 1] + 1, D[i - 1][j - 1] + (A[i - 1] === B[j - 1] ? 0 : 1));
-    report.asr = { model: heard.model, words: A.length, heard: B.length, wer: +(D[A.length][B.length] / A.length).toFixed(4) };
+    // what differs, script word -> heard word (null: missing or extra), to tell a misheard word from a number written out
+    const diffs = [];
+    for (let i = A.length, j = B.length; i > 0 || j > 0;) {
+      if (i > 0 && j > 0 && D[i][j] === D[i - 1][j - 1] + (A[i - 1] === B[j - 1] ? 0 : 1)) { if (A[i - 1] !== B[j - 1]) diffs.push([A[i - 1], B[j - 1]]); i--; j--; }
+      else if (i > 0 && D[i][j] === D[i - 1][j] + 1) { diffs.push([A[i - 1], null]); i--; }
+      else { diffs.push([null, B[j - 1]]); j--; }
+    }
+    report.asr = { model: heard.model, words: A.length, heard: B.length, wer: +(D[A.length][B.length] / A.length).toFixed(4), diffs: diffs.reverse() };
     note += `, recognised ${B.length} of ${A.length} words, word error ${(report.asr.wer * 100).toFixed(2)}%`;
   } else note += ', no speech recogniser: words not checked';
   writeJson(path.join(OUT, 'check.json'), report);

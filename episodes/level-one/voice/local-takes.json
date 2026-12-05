@@ -1,0 +1,1715 @@
+{
+ "model": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+ "voice": "US_James",
+ "kw": {
+  "lang_code": "en"
+ },
+ "retakes_allowed": 3,
+ "load_s": 3.26,
+ "blocks": [
+  {
+   "block": 1,
+   "text": "In this world, everyone has a level. It floats right above your head. You can't hide it. Ever.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/01-5b99152dab-0.wav",
+     "seconds": 5.3,
+     "synth_s": 1.72,
+     "align_s": 19.46,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "level.",
+       "question": false,
+       "move_st": -3.66
+      },
+      {
+       "word": "head.",
+       "question": false,
+       "move_st": -0.77
+      },
+      {
+       "word": "it.",
+       "question": false,
+       "move_st": -0.32
+      },
+      {
+       "word": "Ever.",
+       "question": false,
+       "move_st": -5.14
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -72.1,
+     "end_cut_db": -48.8,
+     "heard": "In this world, everyone has a level, it floats right above your head, you can't hide it, ever."
+    }
+   ]
+  },
+  {
+   "block": 2,
+   "text": "The higher the number, the more respect. My dad is level forty. My sister is level ninety-nine.",
+   "kept": 2,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/02-b7f23a631b-0.wav",
+     "seconds": 6.1,
+     "synth_s": 1.94,
+     "align_s": 0.12,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "respect.",
+       "question": false,
+       "move_st": 0.64
+      },
+      {
+       "word": "forty.",
+       "question": false,
+       "move_st": -6.67
+      },
+      {
+       "word": "ninety-nine.",
+       "question": false,
+       "move_st": 3.13
+      }
+     ],
+     "rising_statements": [
+      "ninety-nine."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -74.2,
+     "end_cut_db": -98.1,
+     "heard": "The higher the number, the more respect, my dad is level 40, my sister is level 99."
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/02-b7f23a631b-1.wav",
+     "seconds": 5.7,
+     "synth_s": 1.82,
+     "align_s": 0.12,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "respect.",
+       "question": false,
+       "move_st": 6.35
+      },
+      {
+       "word": "forty.",
+       "question": false,
+       "move_st": -12.7
+      },
+      {
+       "word": "ninety-nine.",
+       "question": false,
+       "move_st": 0.23
+      }
+     ],
+     "rising_statements": [
+      "respect."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -73.2,
+     "end_cut_db": -99.2,
+     "heard": "the higher the number the more respect my dad is level 40 my sister is level 99"
+    },
+    {
+     "attempt": 2,
+     "file": "voice/takes/02-b7f23a631b-2.wav",
+     "seconds": 6.2,
+     "synth_s": 1.92,
+     "align_s": 0.11,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "respect.",
+       "question": false,
+       "move_st": -2.53
+      },
+      {
+       "word": "forty.",
+       "question": false,
+       "move_st": -4.83
+      },
+      {
+       "word": "ninety-nine.",
+       "question": false,
+       "move_st": 0.67
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -73.7,
+     "end_cut_db": -95.9,
+     "heard": "The higher the number, the more respect, my dad is level 40, my sister is level 99,"
+    }
+   ]
+  },
+  {
+   "block": 3,
+   "text": "And me? Level one. The lowest number in the whole city. Level ones are basically invisible.",
+   "kept": 2,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/03-cd0af60a07-0.wav",
+     "seconds": 6.3,
+     "synth_s": 1.96,
+     "align_s": 0.12,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "me?",
+       "question": true,
+       "move_st": 14.22
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": 5.52
+      },
+      {
+       "word": "city.",
+       "question": false,
+       "move_st": -11.21
+      },
+      {
+       "word": "invisible.",
+       "question": false,
+       "move_st": -2.71
+      }
+     ],
+     "rising_statements": [
+      "one."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -71.1,
+     "end_cut_db": -47.5,
+     "heard": "and me level one the lowest number in the whole city level ones are basically invisible"
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/03-cd0af60a07-1.wav",
+     "seconds": 6,
+     "synth_s": 1.83,
+     "align_s": 0.11,
+     "badness": 1.5,
+     "tone": [
+      {
+       "word": "me?",
+       "question": true,
+       "move_st": 18.61
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": 2.07
+      },
+      {
+       "word": "city.",
+       "question": false,
+       "move_st": 12.69
+      },
+      {
+       "word": "invisible.",
+       "question": false,
+       "move_st": 7.42
+      }
+     ],
+     "rising_statements": [
+      "one.",
+      "city.",
+      "invisible."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -66.3,
+     "end_cut_db": -79.1,
+     "heard": "and me level one the lowest number in the whole city level ones are basically invisible"
+    },
+    {
+     "attempt": 2,
+     "file": "voice/takes/03-cd0af60a07-2.wav",
+     "seconds": 6.5,
+     "synth_s": 2.06,
+     "align_s": 0.12,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "me?",
+       "question": true,
+       "move_st": 11.3
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": -9.83
+      },
+      {
+       "word": "city.",
+       "question": false,
+       "move_st": -11.3
+      },
+      {
+       "word": "invisible.",
+       "question": false,
+       "move_st": -2.85
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -69,
+     "end_cut_db": -93.7,
+     "heard": "and me level one the lowest number in the whole city level ones are basically invisible"
+    }
+   ]
+  },
+  {
+   "block": 4,
+   "text": "At school, nobody even looks at me. Except Brock. Level sixty. Every day, he takes my lunch.",
+   "kept": 1,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/04-9902e85740-0.wav",
+     "seconds": 6.1,
+     "synth_s": 1.97,
+     "align_s": 0.12,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "me.",
+       "question": false,
+       "move_st": -3.24
+      },
+      {
+       "word": "Brock.",
+       "question": false,
+       "move_st": 5.28
+      },
+      {
+       "word": "sixty.",
+       "question": false,
+       "move_st": 6.1
+      },
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": 1
+      }
+     ],
+     "rising_statements": [
+      "Brock.",
+      "sixty."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -75.6,
+     "end_cut_db": -80.4,
+     "heard": "at school nobody even looks at me except brock level 60 every day he takes my lunch"
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/04-9902e85740-1.wav",
+     "seconds": 5.7,
+     "synth_s": 1.85,
+     "align_s": 0.12,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "me.",
+       "question": false,
+       "move_st": -2.15
+      },
+      {
+       "word": "Brock.",
+       "question": false,
+       "move_st": -11.12
+      },
+      {
+       "word": "sixty.",
+       "question": false,
+       "move_st": -26.4
+      },
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": -3.36
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -79.1,
+     "end_cut_db": -74.8,
+     "heard": "At school, nobody even looks at me. Except Brock. Level 60. Every day he takes my lunch."
+    }
+   ]
+  },
+  {
+   "block": 5,
+   "text": "\"Level ones don't need food,\" he says. Everyone laughs. Even the teacher. I spent lunch alone on the steps.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/05-49cf7bd3ff-0.wav",
+     "seconds": 6.8,
+     "synth_s": 2.25,
+     "align_s": 0.15,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "says.",
+       "question": false,
+       "move_st": -5.35
+      },
+      {
+       "word": "laughs.",
+       "question": false,
+       "move_st": -5.59
+      },
+      {
+       "word": "teacher.",
+       "question": false,
+       "move_st": -1.54
+      },
+      {
+       "word": "steps.",
+       "question": false,
+       "move_st": -5.44
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -76.1,
+     "end_cut_db": -89.5,
+     "heard": "\"Level ones don't need food,\" he says. Everyone laughs, even the teacher. \"I spent lunch alone on the steps."
+    }
+   ]
+  },
+  {
+   "block": 6,
+   "text": "So I decided to level up. I trained every single morning. Push-ups. Running. Reading books.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/06-9138e35814-0.wav",
+     "seconds": 5.2,
+     "synth_s": 1.91,
+     "align_s": 0.13,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "up.",
+       "question": false,
+       "move_st": -8.21
+      },
+      {
+       "word": "morning.",
+       "question": false,
+       "move_st": -1.43
+      },
+      {
+       "word": "Push-ups.",
+       "question": false,
+       "move_st": -11.69
+      },
+      {
+       "word": "Running.",
+       "question": false,
+       "move_st": -7.72
+      },
+      {
+       "word": "books.",
+       "question": false,
+       "move_st": -1.46
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      5,
+      5
+     ],
+     "missed_endings": [],
+     "tail_db": -82.6,
+     "end_cut_db": -92.6,
+     "heard": "So I decided to level up, I trained every single morning, push-ups, running, reading books,"
+    }
+   ]
+  },
+  {
+   "block": 7,
+   "text": "I lifted rocks until my arms shook. I even helped a kid with homework.",
+   "kept": 2,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/07-45b3975db7-0.wav",
+     "seconds": 3.8,
+     "synth_s": 1.41,
+     "align_s": 0.11,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "homework.",
+       "question": false,
+       "move_st": 3.33
+      }
+     ],
+     "rising_statements": [
+      "homework."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      2,
+      2
+     ],
+     "missed_endings": [],
+     "tail_db": -68.4,
+     "end_cut_db": -46.8,
+     "heard": "I lifted rocks until my arms shook, I even helped a kid with homework."
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/07-45b3975db7-1.wav",
+     "seconds": 4,
+     "synth_s": 1.49,
+     "align_s": 0.12,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "shook.",
+       "question": false,
+       "move_st": 3.45
+      },
+      {
+       "word": "homework.",
+       "question": false,
+       "move_st": 2.97
+      }
+     ],
+     "rising_statements": [
+      "shook.",
+      "homework."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      2,
+      2
+     ],
+     "missed_endings": [],
+     "tail_db": -73.5,
+     "end_cut_db": -89.8,
+     "heard": "I lifted rocks until my arms shook, I even helped a kid with homework."
+    },
+    {
+     "attempt": 2,
+     "file": "voice/takes/07-45b3975db7-2.wav",
+     "seconds": 4,
+     "synth_s": 1.5,
+     "align_s": 0.11,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "homework.",
+       "question": false,
+       "move_st": -4.65
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      2,
+      2
+     ],
+     "missed_endings": [],
+     "tail_db": -80.2,
+     "end_cut_db": -89.5,
+     "heard": "I lifted rocks until my arms shook, I even helped a kid with homework,"
+    }
+   ]
+  },
+  {
+   "block": 8,
+   "text": "My level? Still one. Dad patted my head and sighed. \"Some people are just ones, buddy.\"",
+   "kept": 2,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/08-5d0944976c-0.wav",
+     "seconds": 5.7,
+     "synth_s": 2.14,
+     "align_s": 0.13,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "level?",
+       "question": true,
+       "move_st": 8.37
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": 2.02
+      },
+      {
+       "word": "sighed.",
+       "question": false,
+       "move_st": -2.01
+      },
+      {
+       "word": "buddy.\"",
+       "question": false,
+       "move_st": 9.79
+      }
+     ],
+     "rising_statements": [
+      "one.",
+      "buddy.\""
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -76.4,
+     "end_cut_db": -95.3,
+     "heard": "\"My level? Still one.\" Dad patted my head and sighed. \"Some people are just ones, buddy.\""
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/08-5d0944976c-1.wav",
+     "seconds": 5.7,
+     "synth_s": 2.2,
+     "align_s": 0.14,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "level?",
+       "question": true,
+       "move_st": 5.51
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": 7.7
+      },
+      {
+       "word": "sighed.",
+       "question": false,
+       "move_st": -6.81
+      },
+      {
+       "word": "buddy.\"",
+       "question": false,
+       "move_st": 13.68
+      }
+     ],
+     "rising_statements": [
+      "one.",
+      "buddy.\""
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -72.5,
+     "end_cut_db": -96.8,
+     "heard": "\"My level?\" \"Still one.\" Dad patted my head and sighed. \"Some people are just ones, buddy.\""
+    },
+    {
+     "attempt": 2,
+     "file": "voice/takes/08-5d0944976c-2.wav",
+     "seconds": 5.9,
+     "synth_s": 2.18,
+     "align_s": 0.13,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "level?",
+       "question": true,
+       "move_st": 11.12
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": -1.29
+      },
+      {
+       "word": "sighed.",
+       "question": false,
+       "move_st": -11.07
+      },
+      {
+       "word": "buddy.\"",
+       "question": false,
+       "move_st": 5.92
+      }
+     ],
+     "rising_statements": [
+      "buddy.\""
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -67.6,
+     "end_cut_db": -55.5,
+     "heard": "My level? Still one. Dad patted my head and sighed. Some people are just ones, buddy."
+    },
+    {
+     "attempt": 3,
+     "file": "voice/takes/08-5d0944976c-3.wav",
+     "seconds": 5.6,
+     "synth_s": 2.04,
+     "align_s": 0.19,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "level?",
+       "question": true,
+       "move_st": 8.96
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": -2.61
+      },
+      {
+       "word": "sighed.",
+       "question": false,
+       "move_st": -3
+      },
+      {
+       "word": "buddy.\"",
+       "question": false,
+       "move_st": 9.01
+      }
+     ],
+     "rising_statements": [
+      "buddy.\""
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -76.6,
+     "end_cut_db": -91.9,
+     "heard": "\"My level?\" \"Still one.\" Dad patted my head and sighed. \"Some people are just ones, buddy.\""
+    }
+   ]
+  },
+  {
+   "block": 9,
+   "text": "That night, I cried in my room. Then Grandpa knocked on my door. He gave me an old rusty key.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/09-d048903245-0.wav",
+     "seconds": 5.3,
+     "synth_s": 2.15,
+     "align_s": 0.12,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "room.",
+       "question": false,
+       "move_st": -11.03
+      },
+      {
+       "word": "door.",
+       "question": false,
+       "move_st": -10.11
+      },
+      {
+       "word": "key.",
+       "question": false,
+       "move_st": -13.23
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -81.4,
+     "end_cut_db": -94.7,
+     "heard": "That night I cried in my room, then grandpa knocked on my door, he gave me an old rusty key."
+    }
+   ]
+  },
+  {
+   "block": 10,
+   "text": "\"Your sign isn't broken,\" he whispered. \"It's just too small.\" I had no idea what that meant.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/10-95f59293fa-0.wav",
+     "seconds": 5.2,
+     "synth_s": 2.25,
+     "align_s": 0.27,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "whispered.",
+       "question": false,
+       "move_st": -1.71
+      },
+      {
+       "word": "small.\"",
+       "question": false,
+       "move_st": -12.41
+      },
+      {
+       "word": "meant.",
+       "question": false,
+       "move_st": -1.91
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -73.9,
+     "end_cut_db": -92.4,
+     "heard": "\"Your sign isn't broken,\" he whispered. \"It's just too small. I had no idea what that meant.\""
+    }
+   ]
+  },
+  {
+   "block": 11,
+   "text": "The key opened a door downstairs. Behind it was a dusty machine. The screen said, \"Level Archive.\"",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/11-73e5fd398b-0.wav",
+     "seconds": 5.7,
+     "synth_s": 2.42,
+     "align_s": 0.13,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "downstairs.",
+       "question": false,
+       "move_st": -1.14
+      },
+      {
+       "word": "machine.",
+       "question": false,
+       "move_st": -1.67
+      },
+      {
+       "word": "Archive.\"",
+       "question": false,
+       "move_st": 6.6
+      }
+     ],
+     "rising_statements": [
+      "Archive.\""
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -77,
+     "end_cut_db": -77.4,
+     "heard": "The key opened a door downstairs, behind it was a dusty machine, the screen said, level archive."
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/11-73e5fd398b-1.wav",
+     "seconds": 5.9,
+     "synth_s": 2.19,
+     "align_s": 0.14,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "downstairs.",
+       "question": false,
+       "move_st": -0.6
+      },
+      {
+       "word": "machine.",
+       "question": false,
+       "move_st": 3.88
+      },
+      {
+       "word": "Archive.\"",
+       "question": false,
+       "move_st": -1.22
+      }
+     ],
+     "rising_statements": [
+      "machine."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -71.6,
+     "end_cut_db": -91.1,
+     "heard": "The key opened a door downstairs, behind it was a dusty machine, the screen said, level archive."
+    },
+    {
+     "attempt": 2,
+     "file": "voice/takes/11-73e5fd398b-2.wav",
+     "seconds": 6,
+     "synth_s": 2.75,
+     "align_s": 0.13,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "downstairs.",
+       "question": false,
+       "move_st": -1.24
+      },
+      {
+       "word": "machine.",
+       "question": false,
+       "move_st": 4.01
+      },
+      {
+       "word": "Archive.\"",
+       "question": false,
+       "move_st": 6.61
+      }
+     ],
+     "rising_statements": [
+      "machine.",
+      "Archive.\""
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -72.1,
+     "end_cut_db": -56.1,
+     "heard": "the key opened a door downstairs behind it was a dusty machine the screen said level archive"
+    },
+    {
+     "attempt": 3,
+     "file": "voice/takes/11-73e5fd398b-3.wav",
+     "seconds": 6,
+     "synth_s": 2.3,
+     "align_s": 0.13,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "downstairs.",
+       "question": false,
+       "move_st": -1.47
+      },
+      {
+       "word": "machine.",
+       "question": false,
+       "move_st": -4.09
+      },
+      {
+       "word": "Archive.\"",
+       "question": false,
+       "move_st": 2.44
+      }
+     ],
+     "rising_statements": [
+      "Archive.\""
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -78.7,
+     "end_cut_db": -79.2,
+     "heard": "The key opened a door downstairs. Behind it was a dusty machine. The screen said, \"Level Archive.\""
+    }
+   ]
+  },
+  {
+   "block": 12,
+   "text": "I typed in my name. The whole room started shaking. Numbers flew across the screen.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/12-52816d8991-0.wav",
+     "seconds": 5.3,
+     "synth_s": 1.91,
+     "align_s": 0.13,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "name.",
+       "question": false,
+       "move_st": -7.02
+      },
+      {
+       "word": "shaking.",
+       "question": false,
+       "move_st": -13.95
+      },
+      {
+       "word": "screen.",
+       "question": false,
+       "move_st": -6.62
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -74,
+     "end_cut_db": -95.8,
+     "heard": "I typed in my name, the whole room started shaking, numbers flew across the screen."
+    }
+   ]
+  },
+  {
+   "block": 13,
+   "text": "My real level wasn't one. My sign can only fit one digit. So it only showed the first.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/13-f2faf26105-0.wav",
+     "seconds": 5.2,
+     "synth_s": 1.87,
+     "align_s": 0.13,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": -1.04
+      },
+      {
+       "word": "digit.",
+       "question": false,
+       "move_st": -0.2
+      },
+      {
+       "word": "first.",
+       "question": false,
+       "move_st": -4.91
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -78.3,
+     "end_cut_db": -82.3,
+     "heard": "My real level wasn't one, my sign can only fit one digit, so it only showed the first,"
+    }
+   ]
+  },
+  {
+   "block": 14,
+   "text": "My real level? One billion. Grandpa nodded. He already knew. The next morning, my sign glitched.",
+   "kept": 1,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/14-53ff4ab437-0.wav",
+     "seconds": 6.1,
+     "synth_s": 2.19,
+     "align_s": 0.13,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "level?",
+       "question": true,
+       "move_st": 4.95
+      },
+      {
+       "word": "billion.",
+       "question": false,
+       "move_st": 3.85
+      },
+      {
+       "word": "nodded.",
+       "question": false,
+       "move_st": 8.27
+      },
+      {
+       "word": "knew.",
+       "question": false,
+       "move_st": -2.95
+      },
+      {
+       "word": "glitched.",
+       "question": false,
+       "move_st": -1.08
+      }
+     ],
+     "rising_statements": [
+      "billion.",
+      "nodded."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      5,
+      5
+     ],
+     "missed_endings": [],
+     "tail_db": -69.8,
+     "end_cut_db": -94.5,
+     "heard": "\"My real level? One billion?\" Grandpa nodded. He already knew. The next morning my sign glitched."
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/14-53ff4ab437-1.wav",
+     "seconds": 6.5,
+     "synth_s": 2.71,
+     "align_s": 0.18,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "level?",
+       "question": true,
+       "move_st": 2.75
+      },
+      {
+       "word": "billion.",
+       "question": false,
+       "move_st": -8.63
+      },
+      {
+       "word": "nodded.",
+       "question": false,
+       "move_st": -4.88
+      },
+      {
+       "word": "knew.",
+       "question": false,
+       "move_st": -1.41
+      },
+      {
+       "word": "glitched.",
+       "question": false,
+       "move_st": -3.34
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      5,
+      5
+     ],
+     "missed_endings": [],
+     "tail_db": -73.8,
+     "end_cut_db": -94.5,
+     "heard": "My real level? One billion. Grandpa nodded. He already knew. The next morning my sign glitched."
+    }
+   ]
+  },
+  {
+   "block": 15,
+   "text": "Ten. A thousand. A million. My sister dropped her phone. Dad's jaw hit the floor.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/15-c63553bfd4-0.wav",
+     "seconds": 5.9,
+     "synth_s": 3.19,
+     "align_s": 0.16,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "Ten.",
+       "question": false,
+       "move_st": -9.43
+      },
+      {
+       "word": "thousand.",
+       "question": false,
+       "move_st": -5.55
+      },
+      {
+       "word": "million.",
+       "question": false,
+       "move_st": -4.62
+      },
+      {
+       "word": "phone.",
+       "question": false,
+       "move_st": -7.93
+      },
+      {
+       "word": "floor.",
+       "question": false,
+       "move_st": -4.95
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      5,
+      5
+     ],
+     "missed_endings": [],
+     "tail_db": -69.7,
+     "end_cut_db": -93,
+     "heard": "Ten, a thousand, a million, my sister dropped her phone, dad's jaw hit the floor."
+    }
+   ]
+  },
+  {
+   "block": 16,
+   "text": "People froze in the street. At school, Brock walked up again. He reached for my lunch.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/16-a3fb62558d-0.wav",
+     "seconds": 5.3,
+     "synth_s": 3.17,
+     "align_s": 0.15,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "street.",
+       "question": false,
+       "move_st": -2.7
+      },
+      {
+       "word": "again.",
+       "question": false,
+       "move_st": -2.78
+      },
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": -2.46
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -70.7,
+     "end_cut_db": -56.6,
+     "heard": "people froze in the street at school brock walked up again he reached for my lunch"
+    }
+   ]
+  },
+  {
+   "block": 17,
+   "text": "Then he saw my number. His face turned white. And he ran. He ran straight through the fence.",
+   "kept": 1,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/17-02553274ac-0.wav",
+     "seconds": 5.6,
+     "synth_s": 3.5,
+     "align_s": 0.16,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "number.",
+       "question": false,
+       "move_st": 7
+      },
+      {
+       "word": "white.",
+       "question": false,
+       "move_st": -0.86
+      },
+      {
+       "word": "ran.",
+       "question": false,
+       "move_st": 3.02
+      },
+      {
+       "word": "fence.",
+       "question": false,
+       "move_st": -12.42
+      }
+     ],
+     "rising_statements": [
+      "number.",
+      "ran."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -79.1,
+     "end_cut_db": -97.3,
+     "heard": "Then he saw my number, his face turned white, and he ran, he ran straight through the fence,"
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/17-02553274ac-1.wav",
+     "seconds": 5,
+     "synth_s": 3.01,
+     "align_s": 0.14,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "number.",
+       "question": false,
+       "move_st": -4.06
+      },
+      {
+       "word": "white.",
+       "question": false,
+       "move_st": -0.06
+      },
+      {
+       "word": "ran.",
+       "question": false,
+       "move_st": -0.89
+      },
+      {
+       "word": "fence.",
+       "question": false,
+       "move_st": -9.54
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      4,
+      4
+     ],
+     "missed_endings": [],
+     "tail_db": -74.5,
+     "end_cut_db": -64.6,
+     "heard": "Then he saw my number, his face turned white, and he ran, he ran straight through the fence,"
+    }
+   ]
+  },
+  {
+   "block": 18,
+   "text": "The next day, he brought me lunch. Even the teacher called me sir. Now everyone wants to be my friend.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/18-6c1637ae99-0.wav",
+     "seconds": 5.7,
+     "synth_s": 3.67,
+     "align_s": 0.26,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": 0.05
+      },
+      {
+       "word": "sir.",
+       "question": false,
+       "move_st": -9.03
+      },
+      {
+       "word": "friend.",
+       "question": false,
+       "move_st": 3.1
+      }
+     ],
+     "rising_statements": [
+      "friend."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -77.6,
+     "end_cut_db": -93.7,
+     "heard": "the next day he brought me lunch, even the teacher called me sir, now everyone wants to be my friend,"
+    },
+    {
+     "attempt": 1,
+     "file": "voice/takes/18-6c1637ae99-1.wav",
+     "seconds": 5.3,
+     "synth_s": 3.52,
+     "align_s": 0.24,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": 3.02
+      },
+      {
+       "word": "sir.",
+       "question": false,
+       "move_st": -1.85
+      },
+      {
+       "word": "friend.",
+       "question": false,
+       "move_st": -3.66
+      }
+     ],
+     "rising_statements": [
+      "lunch."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -80.3,
+     "end_cut_db": -92.7,
+     "heard": "The next day, he brought me lunch, even the teacher called me sir. Now everyone wants to be my friend."
+    },
+    {
+     "attempt": 2,
+     "file": "voice/takes/18-6c1637ae99-2.wav",
+     "seconds": 5.1,
+     "synth_s": 2.99,
+     "align_s": 0.25,
+     "badness": 1,
+     "tone": [
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": 10.78
+      },
+      {
+       "word": "sir.",
+       "question": false,
+       "move_st": -1.6
+      },
+      {
+       "word": "friend.",
+       "question": false,
+       "move_st": 2.05
+      }
+     ],
+     "rising_statements": [
+      "lunch.",
+      "friend."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -73.8,
+     "end_cut_db": -59.5,
+     "heard": "The next day he brought me lunch. Even the teacher called me sir. Now everyone wants to be my friend."
+    },
+    {
+     "attempt": 3,
+     "file": "voice/takes/18-6c1637ae99-3.wav",
+     "seconds": 5.5,
+     "synth_s": 2.79,
+     "align_s": 0.15,
+     "badness": 0.5,
+     "tone": [
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": 2.53
+      },
+      {
+       "word": "sir.",
+       "question": false,
+       "move_st": -0.93
+      },
+      {
+       "word": "friend.",
+       "question": false,
+       "move_st": -7.34
+      }
+     ],
+     "rising_statements": [
+      "lunch."
+     ],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -76.2,
+     "end_cut_db": -56.5,
+     "heard": "The next day he brought me lunch. Even the teacher called me sir. Now everyone wants to be my friend."
+    }
+   ]
+  },
+  {
+   "block": 19,
+   "text": "But I never take anyone's lunch. Because I remember being level one. That night, Grandpa smiled at me.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/19-9c091f08d9-0.wav",
+     "seconds": 6,
+     "synth_s": 2.78,
+     "align_s": 0.15,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "lunch.",
+       "question": false,
+       "move_st": -0.28
+      },
+      {
+       "word": "one.",
+       "question": false,
+       "move_st": -1.85
+      },
+      {
+       "word": "me.",
+       "question": false,
+       "move_st": -0.89
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -69.2,
+     "end_cut_db": -91.8,
+     "heard": "but I never take anyone's lunch because I remember being level one. That night, grandpa smiled at me."
+    }
+   ]
+  },
+  {
+   "block": 20,
+   "text": "\"Now you know our secret,\" he said. His sign flickered for one second. It didn't show a number.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/20-c5d0686254-0.wav",
+     "seconds": 5.3,
+     "synth_s": 2.21,
+     "align_s": 0.12,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "said.",
+       "question": false,
+       "move_st": -1.14
+      },
+      {
+       "word": "second.",
+       "question": false,
+       "move_st": -7.27
+      },
+      {
+       "word": "number.",
+       "question": false,
+       "move_st": -2.7
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      3,
+      3
+     ],
+     "missed_endings": [],
+     "tail_db": -102.5,
+     "end_cut_db": -96.7,
+     "heard": "Now you know our secret, he said, his sign flickered for one second, it didn't show a number."
+    }
+   ]
+  },
+  {
+   "block": 21,
+   "text": "It showed infinity.",
+   "kept": 0,
+   "tries": [
+    {
+     "attempt": 0,
+     "file": "voice/takes/21-1b74dc400b-0.wav",
+     "seconds": 1.6,
+     "synth_s": 0.7,
+     "align_s": 0.08,
+     "badness": 0,
+     "tone": [
+      {
+       "word": "infinity.",
+       "question": false,
+       "move_st": -4.64
+      }
+     ],
+     "rising_statements": [],
+     "falling_questions": [],
+     "wer": 0,
+     "endings_whole": [
+      1,
+      1
+     ],
+     "missed_endings": [],
+     "tail_db": -71.2,
+     "end_cut_db": -49.7,
+     "heard": "It showed infinity."
+    }
+   ]
+  }
+ ],
+ "record_s": 161.9,
+ "pace_s": 1.3,
+ "result": {
+  "assembled_s": 100.776,
+  "paced_s": 96.861,
+  "pause_edits": 74,
+  "words": 343,
+  "pause_gates": [],
+  "moved_line_cuts": 0,
+  "ear": {
+   "loud_off": [],
+   "joins": [],
+   "longest": [
+    {
+     "after": "me?",
+     "t": 10.76,
+     "ms": 250
+    },
+    {
+     "after": "Brock.",
+     "t": 17.96,
+     "ms": 220
+    },
+    {
+     "after": "Push-ups.",
+     "t": 29.38,
+     "ms": 190
+    }
+   ]
+  }
+ }
+}

@@ -16,3 +16,13 @@
 {"t":"2026-12-05T18:50:36.088Z","ms":1796496636088,"video":"_setup","stage":"study","event":"end","who":"readers","note":"nine reports in _scratch/understand"}
 {"t":"2026-12-05T18:50:36.114Z","ms":1796496636114,"video":"_setup","stage":"bench","event":"end","who":"prep","note":"A, B, costume stills against the M1 Pro; L, S, T against the Windows PC"}
 {"t":"2026-12-05T19:36:52.616Z","ms":1796499412616,"video":"_setup","stage":"voice","event":"end"}
+{"t":"2026-12-05T19:51:26.829Z","ms":1796500286829,"video":"_setup","stage":"voice","event":"start","note":"local TTS bake-off: Ming-3.0-tts-0.5B, ZONOS3-Mini, Kokoro-82M"}
+{"t":"2026-12-05T19:58:50.098Z","ms":1796500730098,"video":"_setup","stage":"voice","event":"end","note":"bake-off of 6 local voices done, Ming-3.0 US_James chosen"}
+{"t":"2026-12-05T19:58:50.125Z","ms":1796500730125,"video":"level-one","stage":"voice","event":"start","note":"local voice Ming-3.0-tts-0.5B US_James through the engine path"}
+{"t":"2026-12-05T20:01:33.852Z","ms":1796500893852,"video":"level-one","stage":"voice","event":"end"}
+{"t":"2026-12-05T19:36:52.616Z","ms":1796499412616,"video":"_setup","stage":"voice","event":"end","who":"research","note":"correction: the end at 19:36:52.616Z above was marked without who=research and did not close this run; same time"}
+{"t":"2026-12-05T20:04:29.501Z","ms":1796501069501,"video":"level-one","stage":"render","event":"start","note":"full build on the real voice: plan, solve, gates, stills, picture, finish, check; stage times in build/build-log.json"}
+{"t":"2026-12-05T20:06:40.455Z","ms":1796501200455,"video":"level-one","stage":"render","event":"end","note":"picture 43.4 s and finish 34.3 s done in the first build; its check stopped on a missing asr folder"}
+{"t":"2026-12-05T20:06:40.487Z","ms":1796501200487,"video":"level-one","stage":"check","event":"start","note":"fix the asr folder, rebuild from cache, check"}
+{"t":"2026-12-05T20:07:51.401Z","ms":1796501271401,"video":"level-one","stage":"check","event":"end"}
+{"t":"2026-12-05T20:13:53.544Z","ms":1796501633544,"video":"_setup","stage":"publish","event":"start","note":"final commit: video, analyses, approach"}

@@ -1,0 +1,96 @@
+{
+ "assembled": {
+  "words": 343,
+  "spanS": 99.91,
+  "wpm": 206,
+  "gapShare": 0.268,
+  "silenceShare": 0.174,
+  "silenceMaxMs": 290,
+  "longest": [
+   {
+    "after": "Brock.",
+    "t": 18.59,
+    "ms": 290
+   },
+   {
+    "after": "laughs.",
+    "t": 24.29,
+    "ms": 290
+   },
+   {
+    "after": "level?",
+    "t": 64.86,
+    "ms": 290
+   },
+   {
+    "after": "thousand.",
+    "t": 70.95,
+    "ms": 290
+   },
+   {
+    "after": "me?",
+    "t": 11.18,
+    "ms": 280
+   }
+  ]
+ },
+ "paced": {
+  "words": 343,
+  "spanS": 96,
+  "wpm": 214.4,
+  "gapShare": 0.239,
+  "silenceShare": 0.14,
+  "silenceMaxMs": 250,
+  "longest": [
+   {
+    "after": "me?",
+    "t": 10.76,
+    "ms": 250
+   },
+   {
+    "after": "Brock.",
+    "t": 17.96,
+    "ms": 220
+   },
+   {
+    "after": "Push-ups.",
+    "t": 29.38,
+    "ms": 190
+   },
+   {
+    "after": "Ten.",
+    "t": 67.39,
+    "ms": 180
+   },
+   {
+    "after": "sixty.",
+    "t": 18.82,
+    "ms": 170
+   }
+  ]
+ },
+ "gates_3_2": [],
+ "takes": [
+  "en-A-ahd9ed9e19",
+  "en-B-ah5288a362",
+  "en-C-ahcf6f137f",
+  "en-D-ah5ed49f14",
+  "en-E-ah2b1a2389",
+  "en-F-ah5114549c",
+  "en-G-ah16c5e967",
+  "en-H-ah540460a7",
+  "en-I-ahee7578e8",
+  "en-J-ahf1e4fed5",
+  "en-K-ahbc5447bd",
+  "en-L-ah1ef3f745",
+  "en-M-ah3307d6a8",
+  "en-N-ahc665eb60",
+  "en-O-ahbc6c693a",
+  "en-P-ah37bbf7fb",
+  "en-Q-ah6096903b",
+  "en-R-ah3dc1a531",
+  "en-S-ah0873fb62",
+  "en-T-ahaf52ba11",
+  "en-U-ahc934e7d6"
+ ]
+}

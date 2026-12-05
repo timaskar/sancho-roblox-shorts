@@ -11,3 +11,7 @@ audio/music/*.wav
 __pycache__/
 *.pyc
 .DS_Store
+episodes/*/voice/takes/
+episodes/*/voice/audio/
+episodes/*/voice/paced/*.wav
+episodes/*/build/*.mp4

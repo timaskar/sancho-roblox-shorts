@@ -1,0 +1,132 @@
+{
+ "budget": 1000000000,
+ "total": 2609,
+ "sent": [
+  {
+   "at": "2026-12-05T19:59:16.059Z",
+   "block": "A",
+   "chars": 130,
+   "file": "en-A-ahd9ed9e19.pcm"
+  },
+  {
+   "at": "2026-12-05T19:59:24.899Z",
+   "block": "B",
+   "chars": 131,
+   "file": "en-B-ah5288a362.pcm"
+  },
+  {
+   "at": "2026-12-05T19:59:33.865Z",
+   "block": "C",
+   "chars": 127,
+   "file": "en-C-ahcf6f137f.pcm"
+  },
+  {
+   "at": "2026-12-05T19:59:39.810Z",
+   "block": "D",
+   "chars": 128,
+   "file": "en-D-ah5ed49f14.pcm"
+  },
+  {
+   "at": "2026-12-05T19:59:43.356Z",
+   "block": "E",
+   "chars": 143,
+   "file": "en-E-ah2b1a2389.pcm"
+  },
+  {
+   "at": "2026-12-05T19:59:46.481Z",
+   "block": "F",
+   "chars": 127,
+   "file": "en-F-ah5114549c.pcm"
+  },
+  {
+   "at": "2026-12-05T19:59:54.546Z",
+   "block": "G",
+   "chars": 106,
+   "file": "en-G-ah16c5e967.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:08.469Z",
+   "block": "H",
+   "chars": 123,
+   "file": "en-H-ah540460a7.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:11.960Z",
+   "block": "I",
+   "chars": 129,
+   "file": "en-I-ahee7578e8.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:15.829Z",
+   "block": "J",
+   "chars": 129,
+   "file": "en-J-ahf1e4fed5.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:30.733Z",
+   "block": "K",
+   "chars": 134,
+   "file": "en-K-ahbc5447bd.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:33.921Z",
+   "block": "L",
+   "chars": 119,
+   "file": "en-L-ah1ef3f745.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:37.057Z",
+   "block": "M",
+   "chars": 122,
+   "file": "en-M-ah3307d6a8.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:44.732Z",
+   "block": "N",
+   "chars": 132,
+   "file": "en-N-ahc665eb60.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:49.379Z",
+   "block": "O",
+   "chars": 117,
+   "file": "en-O-ahbc6c693a.pcm"
+  },
+  {
+   "at": "2026-12-05T20:00:54.072Z",
+   "block": "P",
+   "chars": 122,
+   "file": "en-P-ah37bbf7fb.pcm"
+  },
+  {
+   "at": "2026-12-05T20:01:03.445Z",
+   "block": "Q",
+   "chars": 128,
+   "file": "en-Q-ah6096903b.pcm"
+  },
+  {
+   "at": "2026-12-05T20:01:22.494Z",
+   "block": "R",
+   "chars": 138,
+   "file": "en-R-ah3dc1a531.pcm"
+  },
+  {
+   "at": "2026-12-05T20:01:26.676Z",
+   "block": "S",
+   "chars": 138,
+   "file": "en-S-ah0873fb62.pcm"
+  },
+  {
+   "at": "2026-12-05T20:01:30.214Z",
+   "block": "T",
+   "chars": 131,
+   "file": "en-T-ahaf52ba11.pcm"
+  },
+  {
+   "at": "2026-12-05T20:01:32.066Z",
+   "block": "U",
+   "chars": 55,
+   "file": "en-U-ahc934e7d6.pcm"
+  }
+ ]
+}

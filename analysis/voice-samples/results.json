@@ -1,0 +1,775 @@
+{
+ "ming-us-james": {
+  "repo": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+  "voice": "US_James",
+  "takes": [
+   {
+    "seconds": 7.6,
+    "rate": 44100,
+    "words": 25,
+    "heard": "In this world, everyone has a level, it floats right above your head, you can't hide it, ever. The higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -58.5,
+    "statement_falls": "4/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -5.96,
+     -1.08,
+     -9.67,
+     -7.6
+    ],
+    "pitch_median_hz": 118.3,
+    "pitch_range_st": 16.58,
+    "words_per_s": 3.34,
+    "synth_s": 2.6,
+    "rtf": 0.342
+   },
+   {
+    "seconds": 7.6,
+    "rate": 44100,
+    "words": 21,
+    "heard": "my dad is level 40 my sister is level 99 and me level 1 the lowest number in the whole city",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -74.2,
+    "statement_falls": "2/4",
+    "question_rises": null,
+    "last_word_moves_st": [
+     0.16,
+     -2.85,
+     -3.77,
+     2.56
+    ],
+    "pitch_median_hz": 115.3,
+    "pitch_range_st": 25.06,
+    "words_per_s": 2.8,
+    "synth_s": 2.64,
+    "rtf": 0.347
+   },
+   {
+    "seconds": 5.3,
+    "rate": 44100,
+    "words": 17,
+    "heard": "''Your sign isn't broken,'' he whispered. ''It's just too small. I had no idea what that meant.''",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -49.2,
+    "statement_falls": "3/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -2.27,
+     -6.95,
+     -1.46
+    ],
+    "pitch_median_hz": 133.7,
+    "pitch_range_st": 16.92,
+    "words_per_s": 3.26,
+    "synth_s": 1.71,
+    "rtf": 0.322
+   },
+   {
+    "seconds": 4.7,
+    "rate": 44100,
+    "words": 14,
+    "heard": "His sign flickered for one second. It didn't show a number, it showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -61.3,
+    "statement_falls": "3/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -7.22,
+     -3.72,
+     -2.87
+    ],
+    "pitch_median_hz": 106.1,
+    "pitch_range_st": 12.88,
+    "words_per_s": 3.12,
+    "synth_s": 1.52,
+    "rtf": 0.324
+   }
+  ]
+ },
+ "ming-uk-george": {
+  "repo": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+  "voice": "UK_George",
+  "takes": [
+   {
+    "seconds": 9.7,
+    "rate": 44100,
+    "words": 25,
+    "heard": "In this world everyone has a level. It floats right above your head. You can't hide it. Ever. The higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -64.6,
+    "end_cut_db": -73.6,
+    "statement_falls": "2/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -8.31,
+     3.98,
+     7.83,
+     -6.11,
+     1.9
+    ],
+    "pitch_median_hz": 112.3,
+    "pitch_range_st": 14.76,
+    "words_per_s": 2.78,
+    "synth_s": 3.05,
+    "rtf": 0.315
+   },
+   {
+    "seconds": 8.8,
+    "rate": 44100,
+    "words": 21,
+    "heard": "My dad is level 40. My sister is level 99. And me? Level 1, the lowest number in the whole city.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -54.8,
+    "end_cut_db": -78.3,
+    "statement_falls": "4/4",
+    "question_rises": true,
+    "last_word_moves_st": [
+     -3.99,
+     -1.25,
+     6.82,
+     -3.32,
+     -1.28
+    ],
+    "pitch_median_hz": 102.6,
+    "pitch_range_st": 12.17,
+    "words_per_s": 2.63,
+    "synth_s": 2.69,
+    "rtf": 0.306
+   },
+   {
+    "seconds": 6.6,
+    "rate": 44100,
+    "words": 17,
+    "heard": "''Your sign isn't broken,'' he whispered. ''It's just too small. I had no idea what that meant.''",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -68.1,
+    "statement_falls": "2/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -1.05,
+     -4.02,
+     3.05
+    ],
+    "pitch_median_hz": 111.8,
+    "pitch_range_st": 12.91,
+    "words_per_s": 2.63,
+    "synth_s": 2.77,
+    "rtf": 0.419
+   },
+   {
+    "seconds": 5.7,
+    "rate": 44100,
+    "words": 14,
+    "heard": "His sign flickered for one second. It didn't show a number, it showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -76.9,
+    "statement_falls": "1/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -1.18,
+     1.98
+    ],
+    "pitch_median_hz": 105.7,
+    "pitch_range_st": 11.6,
+    "words_per_s": 2.56,
+    "synth_s": 2.21,
+    "rtf": 0.388
+   }
+  ]
+ },
+ "zonos-jett": {
+  "repo": "mlx-community/ZONOS3-Mini",
+  "voice": "jett",
+  "takes": [
+   {
+    "seconds": 8.933,
+    "rate": 44100,
+    "words": 25,
+    "heard": "In this world, everyone has a level. It floats right above your head. You can't hide it. Ever. The higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -58.5,
+    "end_cut_db": -63.9,
+    "statement_falls": "5/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -7.7,
+     -9.01,
+     -6.98,
+     -4.57,
+     -1.48
+    ],
+    "pitch_median_hz": 235.2,
+    "pitch_range_st": 18.43,
+    "words_per_s": 2.86,
+    "synth_s": 1.59,
+    "rtf": 0.178
+   },
+   {
+    "seconds": 8.4,
+    "rate": 44100,
+    "words": 21,
+    "heard": "My dad is level 40. My sister is level 99. And me? Level 1. The lowest number in the whole city.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -72.1,
+    "end_cut_db": -80.9,
+    "statement_falls": "4/4",
+    "question_rises": true,
+    "last_word_moves_st": [
+     -2.13,
+     -1.15,
+     8.55,
+     -2.18,
+     -6.95
+    ],
+    "pitch_median_hz": 201.7,
+    "pitch_range_st": 18.0,
+    "words_per_s": 2.62,
+    "synth_s": 1.18,
+    "rtf": 0.14
+   },
+   {
+    "seconds": 6.867,
+    "rate": 44100,
+    "words": 17,
+    "heard": "Your sign isn't broken, he whispered. It's just too small. I had no idea what that meant.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": -87.4,
+    "end_cut_db": -81.9,
+    "statement_falls": "1/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -0.41,
+     -7.02,
+     -0.26
+    ],
+    "pitch_median_hz": 196.0,
+    "pitch_range_st": 16.11,
+    "words_per_s": 2.58,
+    "synth_s": 0.99,
+    "rtf": 0.144
+   },
+   {
+    "seconds": 5.667,
+    "rate": 44100,
+    "words": 14,
+    "heard": "His sign flickered for one second. It didn't show a number. It showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": -37.6,
+    "end_cut_db": -65.7,
+    "statement_falls": "3/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -3.71,
+     -2.41,
+     -3.62
+    ],
+    "pitch_median_hz": 213.2,
+    "pitch_range_st": 16.92,
+    "words_per_s": 2.6,
+    "synth_s": 0.86,
+    "rtf": 0.152
+   }
+  ]
+ },
+ "zonos-wyatt": {
+  "repo": "mlx-community/ZONOS3-Mini",
+  "voice": "wyatt",
+  "takes": [
+   {
+    "seconds": 12.667,
+    "rate": 44100,
+    "words": 25,
+    "heard": "In this world, everyone has a level. It floats right above your head. You can't hide it. Ever. The higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -70.6,
+    "statement_falls": "4/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -1.92,
+     -0.06,
+     -1.13,
+     -3.03,
+     -1.48
+    ],
+    "pitch_median_hz": 88.4,
+    "pitch_range_st": 7.37,
+    "words_per_s": 2.0,
+    "synth_s": 1.8,
+    "rtf": 0.142
+   },
+   {
+    "seconds": 11.6,
+    "rate": 44100,
+    "words": 21,
+    "heard": "\"My dad is level 40. My sister is level 99. And me? Level 1. The lowest number in the whole city.\"",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -45.1,
+    "statement_falls": "4/4",
+    "question_rises": true,
+    "last_word_moves_st": [
+     -3.62,
+     -1.39,
+     4.56,
+     -2.25,
+     -2.19
+    ],
+    "pitch_median_hz": 83.2,
+    "pitch_range_st": 8.08,
+    "words_per_s": 1.81,
+    "synth_s": 1.66,
+    "rtf": 0.143
+   },
+   {
+    "seconds": 8.467,
+    "rate": 44100,
+    "words": 17,
+    "heard": "Your sign isn't broken, he whispered. It's just too small. I had no idea what that meant.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -52.1,
+    "statement_falls": "2/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -1.42,
+     -3.14,
+     0.09
+    ],
+    "pitch_median_hz": 87.4,
+    "pitch_range_st": 8.18,
+    "words_per_s": 2.05,
+    "synth_s": 1.18,
+    "rtf": 0.139
+   },
+   {
+    "seconds": 7.467,
+    "rate": 44100,
+    "words": 14,
+    "heard": "His sign flickered for one second. It didn't show a number. It showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": -23.4,
+    "end_cut_db": -80.8,
+    "statement_falls": "3/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -0.5,
+     -2.92,
+     -0.57
+    ],
+    "pitch_median_hz": 88.4,
+    "pitch_range_st": 17.76,
+    "words_per_s": 1.99,
+    "synth_s": 1.01,
+    "rtf": 0.135
+   }
+  ]
+ },
+ "kokoro-am-michael": {
+  "repo": "mlx-community/Kokoro-82M-bf16",
+  "voice": "am_michael",
+  "takes": [
+   {
+    "seconds": 8.8,
+    "rate": 24000,
+    "words": 25,
+    "heard": "In this world, everyone has a level. It floats right above your head. You can't hide it. Ever. The higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -55.3,
+    "end_cut_db": -93.8,
+    "statement_falls": "4/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -1.94,
+     1.09,
+     -7.58,
+     -7.79,
+     -1.87
+    ],
+    "pitch_median_hz": 113.6,
+    "pitch_range_st": 10.91,
+    "words_per_s": 3.14,
+    "synth_s": 0.35,
+    "rtf": 0.039
+   },
+   {
+    "seconds": 8.425,
+    "rate": 24000,
+    "words": 21,
+    "heard": "My dad is level 40, my sister is level 99, and me level 1, the lowest number in the whole city.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -78.4,
+    "end_cut_db": -92.6,
+    "statement_falls": "3/4",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -1.34,
+     -4.36,
+     1.14,
+     -6.13
+    ],
+    "pitch_median_hz": 114.7,
+    "pitch_range_st": 9.85,
+    "words_per_s": 2.76,
+    "synth_s": 0.29,
+    "rtf": 0.034
+   },
+   {
+    "seconds": 6.6,
+    "rate": 24000,
+    "words": 17,
+    "heard": "Your sign isn't broken, he whispered. It's just too small. I had no idea what that meant.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": -83.3,
+    "end_cut_db": -89.8,
+    "statement_falls": "1/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -0.93,
+     0.04,
+     0.82
+    ],
+    "pitch_median_hz": 113.4,
+    "pitch_range_st": 10.52,
+    "words_per_s": 3.0,
+    "synth_s": 0.2,
+    "rtf": 0.031
+   },
+   {
+    "seconds": 5.525,
+    "rate": 24000,
+    "words": 14,
+    "heard": "His sign flickered for one second. It didn't show a number. It showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": -61.1,
+    "end_cut_db": -89.1,
+    "statement_falls": "2/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -1.86,
+     -0.41,
+     -1.94
+    ],
+    "pitch_median_hz": 116.5,
+    "pitch_range_st": 10.12,
+    "words_per_s": 2.97,
+    "synth_s": 0.18,
+    "rtf": 0.033
+   }
+  ]
+ },
+ "kokoro-am-puck": {
+  "repo": "mlx-community/Kokoro-82M-bf16",
+  "voice": "am_puck",
+  "takes": [
+   {
+    "seconds": 8.025,
+    "rate": 24000,
+    "words": 25,
+    "heard": "In this world everyone has a level, it floats right above your head, you can't hide it, ever, the higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -45.9,
+    "end_cut_db": -93.7,
+    "statement_falls": "4/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -4.12,
+     -0.89,
+     -3.42,
+     -0.71
+    ],
+    "pitch_median_hz": 105.8,
+    "pitch_range_st": 14.65,
+    "words_per_s": 3.7,
+    "synth_s": 0.26,
+    "rtf": 0.033
+   },
+   {
+    "seconds": 7.675,
+    "rate": 24000,
+    "words": 21,
+    "heard": "My dad is level 40, my sister is level 99, and me, level 1, the lowest number in the whole city.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": -97.7,
+    "end_cut_db": -92.1,
+    "statement_falls": "3/4",
+    "question_rises": false,
+    "last_word_moves_st": [
+     -6.59,
+     -2.37,
+     -1.57,
+     -4.69
+    ],
+    "pitch_median_hz": 106.3,
+    "pitch_range_st": 15.6,
+    "words_per_s": 2.94,
+    "synth_s": 0.24,
+    "rtf": 0.031
+   },
+   {
+    "seconds": 5.775,
+    "rate": 24000,
+    "words": 17,
+    "heard": "Your sign isn't broken, he whispered, it's just too small, I had no idea what that meant.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": -95.8,
+    "end_cut_db": -90.8,
+    "statement_falls": "2/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -0.93,
+     -5.2
+    ],
+    "pitch_median_hz": 101.8,
+    "pitch_range_st": 14.21,
+    "words_per_s": 3.29,
+    "synth_s": 0.18,
+    "rtf": 0.032
+   },
+   {
+    "seconds": 4.9,
+    "rate": 24000,
+    "words": 14,
+    "heard": "His sign flickered for one second, it didn't show a number, it showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": -95.0,
+    "end_cut_db": -90.4,
+    "statement_falls": "3/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -5.38,
+     -0.51,
+     -1.95
+    ],
+    "pitch_median_hz": 110.6,
+    "pitch_range_st": 14.86,
+    "words_per_s": 3.25,
+    "synth_s": 0.17,
+    "rtf": 0.035
+   }
+  ]
+ },
+ "ming-us-james-slow": {
+  "repo": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+  "voice": "US_James",
+  "takes": [
+   {
+    "seconds": 9.0,
+    "rate": 44100,
+    "words": 25,
+    "heard": "In this world everyone has a level, it floats right above your head, you can't hide it, ever. The higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -56.4,
+    "statement_falls": "1/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     4.81,
+     5.64,
+     8.56,
+     -0.8
+    ],
+    "pitch_median_hz": 121.3,
+    "pitch_range_st": 15.27,
+    "words_per_s": 2.78,
+    "synth_s": 3.21,
+    "rtf": 0.356
+   },
+   {
+    "seconds": 5.9,
+    "rate": 44100,
+    "words": 21,
+    "heard": "My dad is level 99 and me? Level 1, the lowest number in the whole city.",
+    "wer": 0.2381,
+    "endings_whole": "4/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -55.1,
+    "statement_falls": "1/4",
+    "question_rises": true,
+    "last_word_moves_st": [
+     -9.97,
+     8.18,
+     5.05
+    ],
+    "pitch_median_hz": 122.3,
+    "pitch_range_st": 17.02,
+    "words_per_s": 3.65,
+    "synth_s": 2.13,
+    "rtf": 0.361
+   },
+   {
+    "seconds": 5.9,
+    "rate": 44100,
+    "words": 17,
+    "heard": "\"Your sign isn't broken,\" he whispered. \"It's just too small. I had no idea what that meant.\"",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -70.9,
+    "statement_falls": "1/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     6.14,
+     -5.99,
+     8.22
+    ],
+    "pitch_median_hz": 119.8,
+    "pitch_range_st": 18.59,
+    "words_per_s": 2.91,
+    "synth_s": 2.12,
+    "rtf": 0.359
+   },
+   {
+    "seconds": 5.1,
+    "rate": 44100,
+    "words": 14,
+    "heard": "His sign flickered for one second. It didn't show a number, it showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -50.0,
+    "statement_falls": "2/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     0.2,
+     -11.63,
+     -14.69
+    ],
+    "pitch_median_hz": 129.2,
+    "pitch_range_st": 14.84,
+    "words_per_s": 2.85,
+    "synth_s": 2.04,
+    "rtf": 0.401
+   }
+  ]
+ },
+ "ming-us-james-mid": {
+  "repo": "mlx-community/Ming-3.0-tts-0.5B-bf16",
+  "voice": "US_James",
+  "takes": [
+   {
+    "seconds": 8.1,
+    "rate": 44100,
+    "words": 25,
+    "heard": "In this world everyone has a level, it floats right above your head. You can't hide it, ever. The higher the number, the more respect.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -59.5,
+    "statement_falls": "3/5",
+    "question_rises": null,
+    "last_word_moves_st": [
+     -2.36,
+     2.81,
+     -7.62,
+     4.11,
+     -8.95
+    ],
+    "pitch_median_hz": 115.8,
+    "pitch_range_st": 15.36,
+    "words_per_s": 3.14,
+    "synth_s": 3.09,
+    "rtf": 0.381
+   },
+   {
+    "seconds": 7.1,
+    "rate": 44100,
+    "words": 21,
+    "heard": "My dad is level 40, my sister is level 99, and me, level 1, the lowest number in the whole city.",
+    "wer": 0.0,
+    "endings_whole": "5/5",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -59.3,
+    "statement_falls": "2/4",
+    "question_rises": true,
+    "last_word_moves_st": [
+     2.97,
+     4.09,
+     9.64,
+     -1.57,
+     -29.41
+    ],
+    "pitch_median_hz": 94.1,
+    "pitch_range_st": 11.28,
+    "words_per_s": 3.02,
+    "synth_s": 2.65,
+    "rtf": 0.373
+   },
+   {
+    "seconds": 4.8,
+    "rate": 44100,
+    "words": 17,
+    "heard": "\"Your sign isn't broken, he's just too small, I had no idea what that meant.\"",
+    "wer": 0.1765,
+    "endings_whole": "2/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -53.9,
+    "statement_falls": "0/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     1.42,
+     5.97
+    ],
+    "pitch_median_hz": 118.9,
+    "pitch_range_st": 15.3,
+    "words_per_s": 3.59,
+    "synth_s": 1.91,
+    "rtf": 0.397
+   },
+   {
+    "seconds": 4.7,
+    "rate": 44100,
+    "words": 14,
+    "heard": "His sign flickered for one second. It didn't show a number, it showed infinity.",
+    "wer": 0.0,
+    "endings_whole": "3/3",
+    "tail_after_last_word_db": null,
+    "end_cut_db": -77.9,
+    "statement_falls": "1/3",
+    "question_rises": null,
+    "last_word_moves_st": [
+     1.08,
+     3.68,
+     -8.96
+    ],
+    "pitch_median_hz": 103.5,
+    "pitch_range_st": 14.55,
+    "words_per_s": 3.18,
+    "synth_s": 1.72,
+    "rtf": 0.366
+   }
+  ]
+ }
+}
