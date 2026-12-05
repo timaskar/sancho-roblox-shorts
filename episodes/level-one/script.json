@@ -1,0 +1,1368 @@
+{
+ "slug": "level-one",
+ "title": "Everyone has a level above their head",
+ "rate": 2.8,
+ "tail": 1.2,
+ "music": "own-loop",
+ "cast_options": {
+  "max": {
+   "tag": "LVL 1",
+   "tag_scale": 0.8
+  },
+  "dad": {
+   "tag": "LVL 40",
+   "tag_scale": 0.8
+  },
+  "sister": {
+   "tag": "LVL 99",
+   "tag_scale": 0.8
+  },
+  "brock": {
+   "tag": "LVL 60",
+   "tag_scale": 0.8
+  },
+  "grandpa": {
+   "tag": "LVL 8",
+   "tag_scale": 0.8
+  },
+  "maxB": {
+   "tag": "LVL 1,000,000,000",
+   "tag_scale": 0.62
+  }
+ },
+ "phrases": [
+  {
+   "n": 1,
+   "text": "In this world, everyone has a level.",
+   "zone": "street",
+   "key": "everyone",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "point_up",
+     "face": "joy"
+    },
+    {
+     "role": "schoolgirl",
+     "act": "wave_hi",
+     "face": "joy",
+     "tag": "LVL 12"
+    },
+    {
+     "role": "schoolboy",
+     "act": "cheer_arms_up",
+     "face": "joy",
+     "tag": "LVL 9"
+    },
+    {
+     "role": "kid",
+     "act": "jump_joy",
+     "face": "joy",
+     "tag": "LVL 2"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "It floats right above your head.",
+   "zone": "street",
+   "key": "floats",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "schoolgirl",
+     "act": "point_up",
+     "face": "joy",
+     "tag": "LVL 12"
+    }
+   ],
+   "cam": {
+    "rig": "medium",
+    "move": "tilt_up"
+   }
+  },
+  {
+   "n": 3,
+   "text": "You can't hide it. Ever.",
+   "zone": "street",
+   "key": "hide",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "schoolboy",
+     "pose": "stand_worried",
+     "act": "scared_hands_up",
+     "face": "confusion",
+     "tag": "LVL 9"
+    }
+   ],
+   "cam": {
+    "rig": "close"
+   }
+  },
+  {
+   "n": 4,
+   "text": "The higher the number, the more respect.",
+   "zone": "street",
+   "key": "higher",
+   "emo": "power",
+   "actors": [
+    {
+     "role": "teacher",
+     "act": "proud_hands_hips",
+     "face": "pride",
+     "tag": "LVL 35"
+    },
+    {
+     "role": "kid",
+     "act": "salute",
+     "face": "joy",
+     "tag": "LVL 2"
+    },
+    {
+     "role": "schoolgirl",
+     "act": "cheer_arms_up",
+     "face": "joy",
+     "tag": "LVL 12"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "My dad is level forty.",
+   "zone": "street",
+   "key": "dad",
+   "emo": "power",
+   "actors": [
+    {
+     "role": "dad",
+     "act": "proud_chest_out",
+     "face": "pride"
+    }
+   ],
+   "cam": {
+    "rig": "low"
+   }
+  },
+  {
+   "n": 6,
+   "text": "My sister is level ninety-nine.",
+   "zone": "street",
+   "key": "sister",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "sister",
+     "act": "wave_hi",
+     "face": "joy"
+    },
+    {
+     "role": "schoolboy",
+     "act": "cheer_arms_up",
+     "face": "joy"
+    }
+   ],
+   "effect": [
+    "sparkles"
+   ],
+   "sfx": [
+    "sparkle"
+   ]
+  },
+  {
+   "n": 7,
+   "text": "And me? Level one.",
+   "zone": "street",
+   "key": "me",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "max",
+     "act": "shrug",
+     "face": "confusion"
+    }
+   ],
+   "cam": {
+    "rig": "close"
+   }
+  },
+  {
+   "n": 8,
+   "text": "The lowest number in the whole city.",
+   "zone": "street",
+   "key": "lowest",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "max",
+     "act": "sad_slump",
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "rig": "high",
+    "move": "pull"
+   }
+  },
+  {
+   "n": 9,
+   "text": "Level ones are basically invisible.",
+   "zone": "street",
+   "key": "ones",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "max",
+     "act": "wave_hi",
+     "face": "confusion"
+    },
+    {
+     "role": "schoolgirl",
+     "pose": "look_at_phone",
+     "act": "look_at_phone",
+     "move": "walk",
+     "face": "calm"
+    },
+    {
+     "role": "schoolboy",
+     "act": "walk_step",
+     "move": "walk",
+     "face": "calm"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "At school, nobody even looks at me.",
+   "zone": "school",
+   "key": "nobody",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "max",
+     "pose": "stand_worried",
+     "act": "sad_slump",
+     "face": "cry"
+    },
+    {
+     "role": "schoolgirl",
+     "act": "turn_back",
+     "face": "smirk"
+    },
+    {
+     "role": "schoolboy",
+     "act": "arms_crossed_annoyed",
+     "face": "smirk"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Except Brock. Level sixty.",
+   "zone": "school",
+   "key": "Brock",
+   "emo": "villain",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "arms_crossed_smug",
+     "face": "smirk"
+    }
+   ],
+   "cam": {
+    "rig": "low",
+    "move": "zoom"
+   },
+   "sfx": [
+    "boom"
+   ],
+   "sfx_gain": -8
+  },
+  {
+   "n": 12,
+   "text": "Every day, he takes my lunch.",
+   "zone": "school",
+   "key": "takes",
+   "emo": "villain",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "hold_up_trophy",
+     "prop": "lunch",
+     "face": "smirk"
+    },
+    {
+     "role": "max",
+     "act": "kneel_beg",
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "text": "\"Level ones don't need food,\" he says.",
+   "zone": "school",
+   "key": "food",
+   "emo": "villain",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "point_laugh",
+     "face": "joy"
+    },
+    {
+     "role": "max",
+     "act": "cower",
+     "face": "fear"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Everyone laughs. Even the teacher.",
+   "zone": "school",
+   "key": "laughs",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "teacher",
+     "act": "laugh_bend",
+     "face": "joy"
+    },
+    {
+     "role": "schoolgirl",
+     "act": "point_laugh",
+     "face": "joy"
+    },
+    {
+     "role": "schoolboy",
+     "act": "laugh_bend",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "text": "I spent lunch alone on the steps.",
+   "zone": "school",
+   "key": "alone",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "max",
+     "pose": "sit",
+     "act": "sit_cry",
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "rig": "wide"
+   }
+  },
+  {
+   "n": 16,
+   "text": "So I decided to level up.",
+   "zone": "street",
+   "key": "decided",
+   "emo": "power",
+   "actors": [
+    {
+     "role": "max",
+     "act": "fist_pump",
+     "face": "pride"
+    }
+   ],
+   "cam": {
+    "rig": "low"
+   }
+  },
+  {
+   "n": 17,
+   "text": "I trained every single morning.",
+   "zone": "street",
+   "key": "trained",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "run_happy",
+     "move": "run",
+     "face": "w_hold_it_in"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "text": "Push-ups. Running. Reading books.",
+   "zone": "street",
+   "key": "Reading",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "hold_item_forward",
+     "prop": "book",
+     "face": "confusion"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "text": "I lifted rocks until my arms shook.",
+   "zone": "street",
+   "key": "lifted",
+   "emo": "power",
+   "actors": [
+    {
+     "role": "max",
+     "act": "throw_up_r",
+     "prop": "rock",
+     "face": "w_hold_it_in"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "I even helped a kid with homework.",
+   "zone": "street",
+   "key": "helped",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "open_palms_explain",
+     "face": "joy"
+    },
+    {
+     "role": "kid",
+     "act": "hold_item_forward",
+     "prop": "book",
+     "face": "confusion"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "text": "My level? Still one.",
+   "zone": "home",
+   "key": "Still",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "max",
+     "act": "facepalm",
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "rig": "medium",
+    "move": "tilt_up"
+   }
+  },
+  {
+   "n": 22,
+   "text": "Dad patted my head and sighed.",
+   "zone": "home",
+   "key": "patted",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "dad",
+     "act": "lean_in",
+     "face": "confusion"
+    },
+    {
+     "role": "max",
+     "act": "sad_slump",
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "text": "\"Some people are just ones, buddy.\"",
+   "zone": "home",
+   "key": "ones",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "dad",
+     "act": "shrug",
+     "face": "calm"
+    },
+    {
+     "role": "max",
+     "act": "cry_standing",
+     "face": "cry"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "text": "That night, I cried in my room.",
+   "zone": "home",
+   "key": "cried",
+   "emo": "sad",
+   "actors": [
+    {
+     "role": "max",
+     "act": "cry_hands_face",
+     "face": "cry"
+    }
+   ],
+   "cam": {
+    "rig": "medium"
+   }
+  },
+  {
+   "n": 25,
+   "text": "Then Grandpa knocked on my door.",
+   "zone": "home",
+   "key": "knocked",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "wave_hi",
+     "move": "step",
+     "face": "joy"
+    },
+    {
+     "role": "max",
+     "act": "jolt_startle",
+     "face": "confusion"
+    }
+   ],
+   "sfx": [
+    "knock"
+   ]
+  },
+  {
+   "n": 26,
+   "text": "He gave me an old rusty key.",
+   "zone": "home",
+   "key": "gave",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "hold_out_r",
+     "prop": "key",
+     "face": "smirk"
+    },
+    {
+     "role": "max",
+     "act": "lean_in",
+     "face": "confusion"
+    }
+   ],
+   "effect": [
+    "sparkles"
+   ],
+   "sfx_at": [
+    [
+     6,
+     "ding"
+    ]
+   ]
+  },
+  {
+   "n": 27,
+   "text": "\"Your sign isn't broken,\" he whispered.",
+   "zone": "home",
+   "key": "broken",
+   "emo": "smug",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "lean_in",
+     "face": "smirk"
+    }
+   ],
+   "cam": {
+    "rig": "close"
+   }
+  },
+  {
+   "n": 28,
+   "text": "\"It's just too small.\"",
+   "zone": "home",
+   "key": "small",
+   "emo": "smug",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "point_up",
+     "face": "smirk"
+    },
+    {
+     "role": "max",
+     "act": "look_up",
+     "face": "confusion"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "I had no idea what that meant.",
+   "zone": "home",
+   "key": "idea",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "thinking_chin",
+     "face": "confusion"
+    }
+   ],
+   "cam": {
+    "rig": "close"
+   }
+  },
+  {
+   "n": 30,
+   "text": "The key opened a door downstairs.",
+   "zone": "office",
+   "key": "opened",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "hold_item_forward",
+     "prop": "key",
+     "move": "step",
+     "face": "confusion"
+    }
+   ],
+   "cam": {
+    "move": "pull"
+   }
+  },
+  {
+   "n": 31,
+   "text": "Behind it was a dusty machine.",
+   "zone": "office",
+   "key": "dusty",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "head_tilt_curious",
+     "face": "confusion"
+    }
+   ],
+   "cam": {
+    "rig": "wide"
+   },
+   "effect": [
+    "dust"
+   ]
+  },
+  {
+   "n": 32,
+   "text": "The screen said, \"Level Archive.\"",
+   "zone": "office",
+   "key": "screen",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "look_over_shoulder",
+     "face": "confusion"
+    }
+   ],
+   "cam": {
+    "rig": "medium",
+    "move": "drift_r"
+   }
+  },
+  {
+   "n": 33,
+   "text": "I typed in my name.",
+   "zone": "office",
+   "key": "typed",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "push_hands",
+     "face": "calm"
+    }
+   ],
+   "sfx_at": [
+    [
+     1,
+     "pop",
+     -10
+    ],
+    [
+     2,
+     "pop",
+     -10
+    ],
+    [
+     3,
+     "pop",
+     -10
+    ],
+    [
+     4,
+     "pop",
+     -10
+    ]
+   ]
+  },
+  {
+   "n": 34,
+   "text": "The whole room started shaking.",
+   "zone": "office",
+   "key": "shaking",
+   "emo": "fear",
+   "actors": [
+    {
+     "role": "max",
+     "act": "jolt_startle",
+     "face": "horror"
+    }
+   ],
+   "sfx_at": [
+    [
+     2,
+     "riser",
+     -6
+    ]
+   ]
+  },
+  {
+   "n": 35,
+   "text": "Numbers flew across the screen.",
+   "zone": "office",
+   "key": "Numbers",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "hands_to_face_shock",
+     "face": "horror"
+    }
+   ],
+   "effect": [
+    "flash"
+   ],
+   "sfx": [
+    "glitch"
+   ]
+  },
+  {
+   "n": 36,
+   "text": "My real level wasn't one.",
+   "zone": "office",
+   "key": "wasn't",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "shocked_freeze",
+     "face": "horror"
+    }
+   ],
+   "cam": {
+    "rig": "face"
+   }
+  },
+  {
+   "n": 37,
+   "text": "My sign can only fit one digit.",
+   "zone": "office",
+   "key": "sign",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "look_up",
+     "face": "confusion"
+    }
+   ],
+   "cam": {
+    "rig": "low",
+    "move": "tilt_up"
+   }
+  },
+  {
+   "n": 38,
+   "text": "So it only showed the first.",
+   "zone": "office",
+   "key": "first",
+   "emo": "smug",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "open_palms_explain",
+     "face": "smirk"
+    },
+    {
+     "role": "max",
+     "act": "head_tilt_curious",
+     "face": "confusion"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "text": "My real level? One billion.",
+   "zone": "office",
+   "key": "billion",
+   "emo": "power",
+   "actors": [
+    {
+     "role": "max",
+     "act": "power_spread",
+     "face": "horror"
+    }
+   ],
+   "cam": {
+    "rig": "low",
+    "move": "rise"
+   },
+   "effect": [
+    "sparkles"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "n": 40,
+   "text": "Grandpa nodded. He already knew.",
+   "zone": "office",
+   "key": "nodded",
+   "emo": "smug",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "arms_crossed_smug",
+     "face": "smirk"
+    },
+    {
+     "role": "max",
+     "act": "look_left",
+     "face": "confusion"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "text": "The next morning, my sign glitched.",
+   "zone": "street",
+   "key": "glitched",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "look_up",
+     "face": "confusion"
+    }
+   ],
+   "cam": {
+    "rig": "medium",
+    "move": "tilt_up"
+   },
+   "tag_steps": [
+    [
+     5,
+     "LVL ?!"
+    ]
+   ],
+   "sfx": [
+    "glitch"
+   ]
+  },
+  {
+   "n": 42,
+   "text": "Ten. A thousand. A million.",
+   "zone": "street",
+   "key": "Ten",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "shocked_freeze",
+     "face": "horror",
+     "tag": "LVL ?!"
+    }
+   ],
+   "cam": {
+    "rig": "medium",
+    "move": "zoom"
+   },
+   "tag_steps": [
+    [
+     0,
+     "LVL 10"
+    ],
+    [
+     2,
+     "LVL 1,000"
+    ],
+    [
+     4,
+     "LVL 1,000,000"
+    ]
+   ],
+   "sfx_at": [
+    [
+     0,
+     "pop",
+     -4
+    ],
+    [
+     2,
+     "pop",
+     -4
+    ],
+    [
+     4,
+     "pop",
+     -4
+    ]
+   ]
+  },
+  {
+   "n": 43,
+   "text": "My sister dropped her phone.",
+   "zone": "street",
+   "key": "dropped",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "sister",
+     "pose": "look_at_phone",
+     "act": "hands_to_face_shock",
+     "prop": "phone",
+     "face": "horror"
+    },
+    {
+     "role": "max",
+     "act": "stand_smile",
+     "face": "joy",
+     "name": "maxB"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "text": "Dad's jaw hit the floor.",
+   "zone": "street",
+   "key": "jaw",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "dad",
+     "act": "hand_to_mouth_gasp",
+     "face": "horror"
+    }
+   ],
+   "cam": {
+    "rig": "close",
+    "move": "sink"
+   }
+  },
+  {
+   "n": 45,
+   "text": "People froze in the street.",
+   "zone": "street",
+   "key": "froze",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "shrug",
+     "face": "confusion",
+     "name": "maxB"
+    },
+    {
+     "role": "schoolgirl",
+     "act": "shocked_freeze",
+     "face": "horror"
+    },
+    {
+     "role": "schoolboy",
+     "act": "hand_to_mouth_gasp",
+     "face": "horror"
+    },
+    {
+     "role": "kid",
+     "act": "scared_hands_up",
+     "face": "fear"
+    }
+   ],
+   "effect": [
+    "flash"
+   ]
+  },
+  {
+   "n": 46,
+   "text": "At school, Brock walked up again.",
+   "zone": "school",
+   "key": "walked",
+   "emo": "villain",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "arms_crossed_smug",
+     "move": "walk",
+     "face": "smirk"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "text": "He reached for my lunch.",
+   "zone": "school",
+   "key": "reached",
+   "emo": "villain",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "hold_out_r",
+     "face": "smirk"
+    },
+    {
+     "role": "max",
+     "act": "stand_smile",
+     "prop": "lunch",
+     "face": "calm",
+     "name": "maxB"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "text": "Then he saw my number.",
+   "zone": "school",
+   "key": "saw",
+   "emo": "fear",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "look_up",
+     "face": "fear"
+    },
+    {
+     "role": "max",
+     "act": "stand_smile",
+     "face": "smirk",
+     "name": "maxB"
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "text": "His face turned white.",
+   "zone": "school",
+   "key": "face",
+   "emo": "fear",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "shocked_freeze",
+     "face": "horror"
+    }
+   ],
+   "cam": {
+    "rig": "face"
+   }
+  },
+  {
+   "n": 50,
+   "text": "And he ran.",
+   "zone": "school",
+   "key": "he",
+   "emo": "fear",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "run_scared",
+     "move": "run",
+     "face": "horror"
+    }
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "n": 51,
+   "text": "He ran straight through the fence.",
+   "zone": "school",
+   "key": "fence",
+   "emo": "fear",
+   "actors": [
+    {
+     "role": "brock",
+     "act": "run_scared",
+     "move": "run",
+     "face": "horror"
+    }
+   ],
+   "cam": {
+    "rig": "wide"
+   },
+   "effect": [
+    "poof"
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "sfx_gain": -6
+  },
+  {
+   "n": 52,
+   "text": "The next day, he brought me lunch.",
+   "zone": "school",
+   "key": "brought",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "brock",
+     "pose": "stand_worried",
+     "act": "kneel_beg",
+     "prop": "lunch",
+     "face": "fear"
+    },
+    {
+     "role": "max",
+     "act": "head_tilt_curious",
+     "face": "smirk",
+     "name": "maxB"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "text": "Even the teacher called me sir.",
+   "zone": "school",
+   "key": "sir",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "teacher",
+     "act": "salute",
+     "face": "joy"
+    },
+    {
+     "role": "max",
+     "act": "shrug",
+     "face": "confusion",
+     "name": "maxB"
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "text": "Now everyone wants to be my friend.",
+   "zone": "school",
+   "key": "everyone",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "stand_smile",
+     "face": "joy",
+     "name": "maxB"
+    },
+    {
+     "role": "schoolgirl",
+     "act": "wave_hi",
+     "face": "joy"
+    },
+    {
+     "role": "schoolboy",
+     "act": "jump_joy",
+     "face": "joy"
+    },
+    {
+     "role": "kid",
+     "act": "cheer_arms_up",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "text": "But I never take anyone's lunch.",
+   "zone": "school",
+   "key": "never",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "hold_out_r",
+     "prop": "lunch",
+     "face": "smirk",
+     "name": "maxB"
+    },
+    {
+     "role": "brock",
+     "act": "hand_on_chest",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "text": "Because I remember being level one.",
+   "zone": "school",
+   "key": "remember",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "max",
+     "act": "hand_on_chest",
+     "face": "joy",
+     "name": "maxB"
+    }
+   ],
+   "cam": {
+    "rig": "close",
+    "move": "drift_l"
+   },
+   "effect": [
+    "sparkles"
+   ]
+  },
+  {
+   "n": 57,
+   "text": "That night, Grandpa smiled at me.",
+   "zone": "home",
+   "key": "smiled",
+   "emo": "joy",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "stand_smile",
+     "face": "joy"
+    },
+    {
+     "role": "max",
+     "act": "stand_smile",
+     "face": "joy",
+     "name": "maxB"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "text": "\"Now you know our secret,\" he said.",
+   "zone": "home",
+   "key": "secret",
+   "emo": "smug",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "lean_in",
+     "face": "smirk"
+    }
+   ],
+   "cam": {
+    "rig": "close"
+   }
+  },
+  {
+   "n": 59,
+   "text": "His sign flickered for one second.",
+   "zone": "home",
+   "key": "flickered",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "arms_crossed",
+     "face": "calm"
+    }
+   ],
+   "cam": {
+    "rig": "medium",
+    "move": "tilt_up"
+   },
+   "tag_steps": [
+    [
+     2,
+     "LVL ∞"
+    ],
+    [
+     3,
+     "LVL 8"
+    ],
+    [
+     4,
+     "LVL ∞"
+    ],
+    [
+     5,
+     "LVL 8"
+    ]
+   ],
+   "sfx_at": [
+    [
+     2,
+     "glitch",
+     -6
+    ]
+   ]
+  },
+  {
+   "n": 60,
+   "text": "It didn't show a number.",
+   "zone": "home",
+   "key": "didn't",
+   "emo": "shock",
+   "actors": [
+    {
+     "role": "max",
+     "act": "hands_to_face_shock",
+     "face": "horror",
+     "name": "maxB"
+    }
+   ],
+   "sfx_at": [
+    [
+     2,
+     "riser",
+     -6
+    ]
+   ]
+  },
+  {
+   "n": 61,
+   "text": "It showed infinity.",
+   "zone": "home",
+   "key": "infinity",
+   "emo": "power",
+   "actors": [
+    {
+     "role": "grandpa",
+     "act": "power_spread",
+     "face": "smirk"
+    }
+   ],
+   "cam": {
+    "rig": "low",
+    "move": "zoom"
+   },
+   "tag_steps": [
+    [
+     2,
+     "LVL ∞"
+    ]
+   ],
+   "effect": [
+    "flash"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  }
+ ]
+}

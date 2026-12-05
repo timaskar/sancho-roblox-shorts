@@ -1,0 +1,13 @@
+# build cache and intermediates (rebuilt by tools/build.mjs)
+.cache/
+episodes/*/build-draft/
+episodes/*/build/finish/
+episodes/*/build/stills/
+episodes/*/build/asr/
+episodes/*/build/picture.mp4
+# the music WAV is 43 MB: tools/make_audio.py rebuilds it bit for bit (fixed seed)
+audio/music/*.wav
+# local Python and OS files
+__pycache__/
+*.pyc
+.DS_Store

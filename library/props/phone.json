@@ -1,0 +1,1 @@
+{"parts":[{"shape":"box","cf":[0,0,0,1.0,0,0.0,0,1,0,-0.0,0,1.0],"size":[0.12,1.0,0.56],"color":[30,32,40],"material":"SmoothPlastic","transparency":0,"reflectance":0,"castShadow":true},{"shape":"box","cf":[-0.07,0.02,0,1.0,0,0.0,0,1,0,-0.0,0,1.0],"size":[0.02,0.86,0.48],"color":[90,200,255],"material":"Neon","transparency":0,"reflectance":0,"castShadow":true}]}

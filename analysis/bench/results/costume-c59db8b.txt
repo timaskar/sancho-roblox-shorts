@@ -1,0 +1,12 @@
+costume library run 1: 0.60 s, exit 0, size 8.6M, load 3.54 4.57 4.82
+costume library run 2: 0.57 s, exit 0, size 8.6M, load 4.05 4.66 4.85
+costume library run 3: 0.52 s, exit 0, size 8.6M, load 4.05 4.66 4.85
+costume library run 4: 0.58 s, exit 0, size 8.6M, load 4.05 4.66 4.85
+costume stills (11) run 1: 2.11 s, exit 0, files 11, load 4.05 4.66 4.85
+costume stills (11) run 2: 1.98 s, exit 0, files 11, load 4.05 4.66 4.85
+costume stills (11) run 3: 2.09 s, exit 0, files 11, load 3.97 4.63 4.84
+costume stills (11) run 4: 1.99 s, exit 0, files 11, load 3.97 4.63 4.84
+costume stills (10) run 1: 1.88 s, exit 0, files 10, load 3.97 4.62 4.83
+costume stills (10) run 2: 1.85 s, exit 0, files 10, load 3.97 4.62 4.83
+costume stills (10) run 3: 1.88 s, exit 0, files 10, load 3.97 4.62 4.83
+costume stills (10) run 4: 1.86 s, exit 0, files 10, load 4.29 4.68 4.85

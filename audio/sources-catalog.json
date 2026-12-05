@@ -1,0 +1,77 @@
+{
+ "assets": [
+  {
+   "id": "own-loop",
+   "media_kind": "music",
+   "path": "music/own-loop.wav",
+   "sha256": "e9b2e40025ffd5dc9b8d90f65a9e7de8ea11951c2b30a8af1fa3ff7d154d0149",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false,
+   "notes": "C major, 120 bpm, 150 s: pad, bass, kick, clap, hats, plucked arpeggio, bell motif"
+  },
+  {
+   "id": "own-whoosh",
+   "media_kind": "sfx",
+   "path": "sfx/whoosh.wav",
+   "sha256": "458ff955e7aa434a65056113769133fcdf8423a2aa6880faa79583f95dfc3403",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  },
+  {
+   "id": "own-boom",
+   "media_kind": "sfx",
+   "path": "sfx/boom.wav",
+   "sha256": "81745766c0fd12a403294c4819fd7731274dfd2524fb2fa3de2319cd0b4ca145",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  },
+  {
+   "id": "own-pop",
+   "media_kind": "sfx",
+   "path": "sfx/pop.wav",
+   "sha256": "afefcf92711317dca0b42290dacbf7f0761d3ab12b1c0d72786dcd139c08a8fb",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  },
+  {
+   "id": "own-ding",
+   "media_kind": "sfx",
+   "path": "sfx/ding.wav",
+   "sha256": "8661b18bab0edea6626919c43d51913847e648af8229daf22db45beb529a18b1",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  },
+  {
+   "id": "own-sparkle",
+   "media_kind": "sfx",
+   "path": "sfx/sparkle.wav",
+   "sha256": "3993b301c51f0c789c12fbf52c548ae403a0f74be5088dc2554ea1ac09142a9c",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  },
+  {
+   "id": "own-riser",
+   "media_kind": "sfx",
+   "path": "sfx/riser.wav",
+   "sha256": "ae05c773397c45f0a76783f0e47b4f164b863309d36d65f16493adea2cea9a0b",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  },
+  {
+   "id": "own-glitch",
+   "media_kind": "sfx",
+   "path": "sfx/glitch.wav",
+   "sha256": "635bef8890a17a8b2a4ecf1cb73ab353f66117ce6ab3fee6a05dfb7b50631f91",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  },
+  {
+   "id": "own-knock",
+   "media_kind": "sfx",
+   "path": "sfx/knock.wav",
+   "sha256": "4ab34f614d5a684434a6506a3b68c70b6b45b01ab99404854a98c92c28ca0034",
+   "license": "own work: synthesised from scratch by tools/make_audio.py (no samples, no AI), CC0-1.0",
+   "ai_generated": false
+  }
+ ]
+}

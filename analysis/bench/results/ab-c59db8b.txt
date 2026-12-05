@@ -1,0 +1,10 @@
+A run 1: 5.36 s, exit 0, кадр 7 мс, load 3.04 2.90 4.05
+A run 2: 4.98 s, exit 0, кадр 5 мс, load 5.44 3.39 4.22
+A run 3: 4.96 s, exit 0, кадр 5 мс, load 7.41 3.84 4.37
+A run 4: 4.97 s, exit 0, кадр 5 мс, load 8.74 4.17 4.49
+A run 5: 4.97 s, exit 0, кадр 4 мс, load 10.52 4.62 4.64
+B run 1: 5.47 s, exit 0, ℹ tests 30 ℹ pass 30 ℹ fail 0 ℹ skipped 0 ℹ duration_ms 5407.8445 , load 11.36 4.89 4.74
+B run 2: 5.52 s, exit 0, ℹ tests 30 ℹ pass 30 ℹ fail 0 ℹ skipped 0 ℹ duration_ms 5446.926459 , load 13.17 5.37 4.91
+B run 3: 5.53 s, exit 0, ℹ tests 30 ℹ pass 30 ℹ fail 0 ℹ skipped 0 ℹ duration_ms 5476.5785 , load 13.88 5.65 5.01
+B run 4: 5.46 s, exit 0, ℹ tests 30 ℹ pass 30 ℹ fail 0 ℹ skipped 0 ℹ duration_ms 5381.881917 , load 13.25 5.65 5.01
+B run 5: 5.43 s, exit 0, ℹ tests 30 ℹ pass 30 ℹ fail 0 ℹ skipped 0 ℹ duration_ms 5366.475459 , load 14.59 6.06 5.16

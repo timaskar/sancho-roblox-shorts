@@ -1,0 +1,18 @@
+{"t":"2026-12-05T17:55:42.000Z","ms":1796493342000,"video":"_setup","stage":"clone","event":"start","who":"git","note":"clone of both repositories; end time read from file times, about 30 s precision","backfilled":true}
+{"t":"2026-12-05T17:59:00.000Z","ms":1796493540000,"video":"_setup","stage":"clone","event":"end","who":"git","code":0,"backfilled":true}
+{"t":"2026-12-05T18:03:10.000Z","ms":1796493790000,"video":"_setup","stage":"study","event":"start","who":"readers","note":"nine parallel readers map the engine and the studio project","backfilled":true}
+{"t":"2026-12-05T18:04:09.000Z","ms":1796493849000,"video":"_setup","stage":"install","event":"start","who":"brew","note":"brew install ffmpeg-full (47 dependencies)","backfilled":true}
+{"t":"2026-12-05T18:04:10.000Z","ms":1796493850000,"video":"_setup","stage":"install","event":"start","who":"npm","note":"npm ci in sancho-engine (28 packages)","backfilled":true}
+{"t":"2026-12-05T18:04:14.000Z","ms":1796493854000,"video":"_setup","stage":"install","event":"end","who":"npm","code":0,"backfilled":true}
+{"t":"2026-12-05T18:06:21.000Z","ms":1796493981000,"video":"_setup","stage":"install","event":"end","who":"brew","code":0,"backfilled":true}
+{"t":"2026-12-05T18:07:13.000Z","ms":1796494033000,"video":"_setup","stage":"install","event":"start","who":"selftest","note":"engine render self-test: WebGPU, test scene, determinism, encode","backfilled":true}
+{"t":"2026-12-05T18:07:22.000Z","ms":1796494042000,"video":"_setup","stage":"install","event":"end","who":"selftest","code":0,"backfilled":true}
+{"t":"2026-12-05T18:07:47.000Z","ms":1796494067000,"video":"_setup","stage":"install","event":"start","who":"uv","note":"uv, Python 3.12 environment, Kokoro, torch","backfilled":true}
+{"t":"2026-12-05T18:09:06.000Z","ms":1796494146000,"video":"_setup","stage":"install","event":"end","who":"uv","code":0,"backfilled":true}
+{"t":"2026-12-05T18:10:40.000Z","ms":1796494240000,"video":"_setup","stage":"install","event":"start","who":"tts","note":"spaCy English model and the first synthesis (model download included)","backfilled":true}
+{"t":"2026-12-05T18:11:15.000Z","ms":1796494275000,"video":"_setup","stage":"install","event":"end","who":"tts","code":0,"backfilled":true}
+{"t":"2026-12-05T18:27:47.278Z","ms":1796495267278,"video":"_setup","stage":"voice","event":"start","who":"research","note":"web research: best local speech model as of December 2026"}
+{"t":"2026-12-05T18:27:47.309Z","ms":1796495267309,"video":"_setup","stage":"bench","event":"start","who":"prep","note":"device comparison: worktrees at the old commits, town library rebuilt"}
+{"t":"2026-12-05T18:50:36.088Z","ms":1796496636088,"video":"_setup","stage":"study","event":"end","who":"readers","note":"nine reports in _scratch/understand"}
+{"t":"2026-12-05T18:50:36.114Z","ms":1796496636114,"video":"_setup","stage":"bench","event":"end","who":"prep","note":"A, B, costume stills against the M1 Pro; L, S, T against the Windows PC"}
+{"t":"2026-12-05T19:36:52.616Z","ms":1796499412616,"video":"_setup","stage":"voice","event":"end"}
