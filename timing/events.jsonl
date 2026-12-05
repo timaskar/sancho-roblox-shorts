@@ -26,3 +26,4 @@
 {"t":"2026-12-05T20:06:40.487Z","ms":1796501200487,"video":"level-one","stage":"check","event":"start","note":"fix the asr folder, rebuild from cache, check"}
 {"t":"2026-12-05T20:07:51.401Z","ms":1796501271401,"video":"level-one","stage":"check","event":"end"}
 {"t":"2026-12-05T20:13:53.544Z","ms":1796501633544,"video":"_setup","stage":"publish","event":"start","note":"final commit: video, analyses, approach"}
+{"t":"2026-12-05T20:14:52.835Z","ms":1796501692835,"video":"_setup","stage":"publish","event":"end","note":"pushed f2756f9; repo, zip, raw video and Pages checked without login"}
